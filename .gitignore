@@ -1,0 +1,67 @@
+# Secrets & local channel credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+!.env.*.example
+.env.instagram
+.env.instagram.candidate
+.env.r2
+
+# Per-channel runtime config & state (each machine keeps its own!)
+channel_config.json
+episode_history.json
+carousel_history.json
+story_history.json
+character_history.json
+character_review_state.json
+analytics_history.json
+content_calendar.json
+revision_queue.json
+automation_state.json
+publishing_log.json
+mochi_studio_v2/config/canva_templates.json
+mochi_studio_v2/config/windows_tasks.json
+
+# Runtime directories & generated media
+daily_content/*
+!daily_content/.gitkeep
+logs/*
+!logs/.gitkeep
+backups/*
+!backups/.gitkeep
+weekly_reports/*
+!weekly_reports/.gitkeep
+output/*
+!output/.gitkeep
+mochi_studio_v2/episodes/*
+!mochi_studio_v2/episodes/.gitkeep
+tmp/
+
+# Dependencies & caches
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.cache/
+*.onnx
+*.bin
+models/
+
+# Generated media files (keep bundled reusable example audio assets)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.srt
+*.vtt
+!mochi_studio_v2/assets/music/*.wav
+!mochi_studio_v2/assets/sfx/*.wav
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

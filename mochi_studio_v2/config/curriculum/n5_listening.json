@@ -1,0 +1,175 @@
+{
+  "level": "n5",
+  "stage": "F",
+  "objectives": [
+    {
+      "objective_id": "LST_001",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "F",
+      "category": "listening",
+      "subcategory": "recognition",
+      "difficulty": 1,
+      "japanese_topic": "聞き取りクイズ",
+      "reading": "ききとりくいず",
+      "meaning": "Listening word recognition",
+      "learning_goal": "Identify spoken beginner words without reading.",
+      "prerequisite_objective_ids": [
+        "FND_002"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "LST_002",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "F",
+      "category": "listening",
+      "subcategory": "politeness",
+      "difficulty": 2,
+      "japanese_topic": "丁寧さの違い",
+      "reading": "ていねいさのちがい",
+      "meaning": "Casual vs polite listening cues",
+      "learning_goal": "Hear polite ます/です vs casual speech.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "interactive_challenge",
+        "anime_vs_real"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "LST_003",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "F",
+      "category": "listening",
+      "subcategory": "numbers_time",
+      "difficulty": 2,
+      "japanese_topic": "時間と値段",
+      "reading": "じかんとねだん",
+      "meaning": "Listening to times & yen prices",
+      "learning_goal": "Catch times and prices spoken at natural speed.",
+      "prerequisite_objective_ids": [
+        "FND_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "LST_004",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "F",
+      "category": "listening",
+      "subcategory": "quick_qa",
+      "difficulty": 2,
+      "japanese_topic": "即答クイズ",
+      "reading": "そくとうくいず",
+      "meaning": "Quick spoken Q&A comprehension",
+      "learning_goal": "Choose the natural reply to a spoken question.",
+      "prerequisite_objective_ids": [
+        "GRM_003"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    }
+  ]
+}

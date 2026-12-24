@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "brand_mascot_media_ids": [],
+  "reference_design_id": "",
+  "note": "Optional: populate with your own Canva media & template IDs if using Canva MCP."
+}

@@ -1,0 +1,446 @@
+{
+  "level": "n5",
+  "stage": "E",
+  "objectives": [
+    {
+      "objective_id": "CNV_001",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "meeting_people",
+      "difficulty": 2,
+      "japanese_topic": "はじめまして！",
+      "reading": "",
+      "meaning": "Meeting someone new",
+      "learning_goal": "Introduce name, origin, and polite closing.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "CNV_002",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "restaurant",
+      "difficulty": 2,
+      "japanese_topic": "注文をお願いします",
+      "reading": "",
+      "meaning": "Ordering at a restaurant",
+      "learning_goal": "Get attention (すみません), order items, and say ありがとうございます.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "CNV_003",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "shopping",
+      "difficulty": 2,
+      "japanese_topic": "これはいくらですか",
+      "reading": "",
+      "meaning": "Shopping & asking prices",
+      "learning_goal": "Ask price, say お願いします, or politely decline.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "CNV_004",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "directions",
+      "difficulty": 2,
+      "japanese_topic": "駅はどこですか",
+      "reading": "",
+      "meaning": "Asking for directions",
+      "learning_goal": "Ask where a station or restroom is and understand right/left/straight.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "CNV_005",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "family",
+      "difficulty": 2,
+      "japanese_topic": "家族の話",
+      "reading": "",
+      "meaning": "Talking about your family",
+      "learning_goal": "Describe who is in your family politely.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "CNV_006",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "routines",
+      "difficulty": 2,
+      "japanese_topic": "私の一日",
+      "reading": "",
+      "meaning": "Describing daily routines",
+      "learning_goal": "Tell time and 3 simple daily actions.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "CNV_007",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "requests",
+      "difficulty": 2,
+      "japanese_topic": "もう一度お願いします",
+      "reading": "",
+      "meaning": "Asking someone to repeat slowly",
+      "learning_goal": "Survive real conversations when Japanese feels too fast.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "CNV_008",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "describing",
+      "difficulty": 2,
+      "japanese_topic": "この店はおいしいです",
+      "reading": "",
+      "meaning": "Describing places and objects",
+      "learning_goal": "Compliment food, weather, or places naturally.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "CNV_009",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "konbini",
+      "difficulty": 2,
+      "japanese_topic": "袋はいりますか",
+      "reading": "",
+      "meaning": "Convenience store checkout",
+      "learning_goal": "Understand the 3 questions clerks always ask in Japan.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "CNV_010",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "conversation",
+      "subcategory": "train_station",
+      "difficulty": 2,
+      "japanese_topic": "切符をください",
+      "reading": "",
+      "meaning": "At a Japanese train station",
+      "learning_goal": "Ask which platform/line goes to your destination.",
+      "prerequisite_objective_ids": [
+        "FND_006",
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    }
+  ]
+}

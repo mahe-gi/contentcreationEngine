@@ -1,0 +1,5029 @@
+{
+  "level": "n5",
+  "stage": "C",
+  "note": "Linked to mochi_studio_v2/config/character_curriculum.json (100 beginner Kanji, zero duplication).",
+  "objectives": [
+    {
+      "objective_id": "KNJ_001",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "山",
+      "reading": "やま",
+      "meaning": "mountain",
+      "learning_goal": "Recognize 山 (mountain) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05c71"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "富士山",
+          "reading": "",
+          "meaning": "Fujisan — Mt. Fuji"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/山",
+        "https://en.wiktionary.org/wiki/山",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=山"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_002",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "川",
+      "reading": "かわ",
+      "meaning": "river",
+      "learning_goal": "Recognize 川 (river) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05ddd"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "川口",
+          "reading": "",
+          "meaning": "kawaguchi — river mouth"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/川",
+        "https://en.wiktionary.org/wiki/川",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=川"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_003",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "木",
+      "reading": "き",
+      "meaning": "tree, wood",
+      "learning_goal": "Recognize 木 (tree, wood) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_06728"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "木曜日",
+          "reading": "",
+          "meaning": "mokuyōbi — Thursday"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/木",
+        "https://en.wiktionary.org/wiki/木",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=木"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP001"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [
+        "EP001"
+      ],
+      "first_taught_date": "2026-12-21",
+      "last_revision_date": null,
+      "coverage_status": "published_taught"
+    },
+    {
+      "objective_id": "KNJ_004",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "日",
+      "reading": "ひ",
+      "meaning": "sun, day",
+      "learning_goal": "Recognize 日 (sun, day) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_065e5"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "日本",
+          "reading": "",
+          "meaning": "Nihon — Japan"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/日",
+        "https://en.wiktionary.org/wiki/日",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=日"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_005",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "月",
+      "reading": "つき",
+      "meaning": "moon, month",
+      "learning_goal": "Recognize 月 (moon, month) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_06708"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "月曜日",
+          "reading": "",
+          "meaning": "getsuyōbi — Monday"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/月",
+        "https://en.wiktionary.org/wiki/月",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=月"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_006",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "火",
+      "reading": "ひ",
+      "meaning": "fire",
+      "learning_goal": "Recognize 火 (fire) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0706b"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "花火",
+          "reading": "",
+          "meaning": "hanabi — fireworks"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/火",
+        "https://en.wiktionary.org/wiki/火",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=火"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_007",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "水",
+      "reading": "みず",
+      "meaning": "water",
+      "learning_goal": "Recognize 水 (water) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_06c34"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "水曜日",
+          "reading": "",
+          "meaning": "suiyōbi — Wednesday"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/水",
+        "https://en.wiktionary.org/wiki/水",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=水"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_008",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "土",
+      "reading": "つち",
+      "meaning": "earth, soil",
+      "learning_goal": "Recognize 土 (earth, soil) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0571f"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "土曜日",
+          "reading": "",
+          "meaning": "doyōbi — Saturday"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/土",
+        "https://en.wiktionary.org/wiki/土",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=土"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_009",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "金",
+      "reading": "かね / きん",
+      "meaning": "gold, money, metal",
+      "learning_goal": "Recognize 金 (gold, money, metal) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_091d1"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "お金",
+          "reading": "",
+          "meaning": "okane — money"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/金",
+        "https://en.wiktionary.org/wiki/金",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=金"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_010",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "田",
+      "reading": "た",
+      "meaning": "rice field",
+      "learning_goal": "Recognize 田 (rice field) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_07530"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "田中",
+          "reading": "",
+          "meaning": "Tanaka — common surname"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/田",
+        "https://en.wiktionary.org/wiki/田",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=田"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_011",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "口",
+      "reading": "くち",
+      "meaning": "mouth, opening",
+      "learning_goal": "Recognize 口 (mouth, opening) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_053e3"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "出口",
+          "reading": "",
+          "meaning": "deguchi — exit"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/口",
+        "https://en.wiktionary.org/wiki/口",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=口"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_012",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "目",
+      "reading": "め",
+      "meaning": "eye",
+      "learning_goal": "Recognize 目 (eye) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_076ee"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "目薬",
+          "reading": "",
+          "meaning": "megusuri — eye drops"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/目",
+        "https://en.wiktionary.org/wiki/目",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=目"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_013",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "耳",
+      "reading": "みみ",
+      "meaning": "ear",
+      "learning_goal": "Recognize 耳 (ear) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08033"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "耳かき",
+          "reading": "",
+          "meaning": "mimikaki — ear pick"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/耳",
+        "https://en.wiktionary.org/wiki/耳",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=耳"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_014",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "手",
+      "reading": "て",
+      "meaning": "hand",
+      "learning_goal": "Recognize 手 (hand) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0624b"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "手紙",
+          "reading": "",
+          "meaning": "tegami — letter"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/手",
+        "https://en.wiktionary.org/wiki/手",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=手"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_015",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "足",
+      "reading": "あし",
+      "meaning": "foot, leg",
+      "learning_goal": "Recognize 足 (foot, leg) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08db3"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "遠足",
+          "reading": "",
+          "meaning": "ensoku — field trip"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/足",
+        "https://en.wiktionary.org/wiki/足",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=足"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_016",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "人",
+      "reading": "ひと",
+      "meaning": "person",
+      "learning_goal": "Recognize 人 (person) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04eba"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "日本人",
+          "reading": "",
+          "meaning": "Nihonjin — Japanese person"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/人",
+        "https://en.wiktionary.org/wiki/人",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=人"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_017",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "力",
+      "reading": "ちから",
+      "meaning": "power, strength",
+      "learning_goal": "Recognize 力 (power, strength) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0529b"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "力士",
+          "reading": "",
+          "meaning": "rikishi — sumo wrestler"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/力",
+        "https://en.wiktionary.org/wiki/力",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=力"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_018",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "一",
+      "reading": "いち",
+      "meaning": "one",
+      "learning_goal": "Recognize 一 (one) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e00"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "一つ",
+          "reading": "",
+          "meaning": "hitotsu — one item"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/一",
+        "https://en.wiktionary.org/wiki/一",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=一"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_019",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "二",
+      "reading": "に",
+      "meaning": "two",
+      "learning_goal": "Recognize 二 (two) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e8c"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "二つ",
+          "reading": "",
+          "meaning": "futatsu — two items"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/二",
+        "https://en.wiktionary.org/wiki/二",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=二"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_020",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "三",
+      "reading": "さん",
+      "meaning": "three",
+      "learning_goal": "Recognize 三 (three) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e09"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "三つ",
+          "reading": "",
+          "meaning": "mittsu — three items"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/三",
+        "https://en.wiktionary.org/wiki/三",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=三"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_021",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "四",
+      "reading": "し / よん",
+      "meaning": "four",
+      "learning_goal": "Recognize 四 (four) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_056db"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "四月",
+          "reading": "",
+          "meaning": "shigatsu — April"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/四",
+        "https://en.wiktionary.org/wiki/四",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=四"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_022",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "五",
+      "reading": "ご",
+      "meaning": "five",
+      "learning_goal": "Recognize 五 (five) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e94"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "五つ",
+          "reading": "",
+          "meaning": "itsutsu — five items"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/五",
+        "https://en.wiktionary.org/wiki/五",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=五"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_023",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "六",
+      "reading": "ろく",
+      "meaning": "six",
+      "learning_goal": "Recognize 六 (six) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0516d"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "六月",
+          "reading": "",
+          "meaning": "rokugatsu — June"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/六",
+        "https://en.wiktionary.org/wiki/六",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=六"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_024",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "七",
+      "reading": "しち / なな",
+      "meaning": "seven",
+      "learning_goal": "Recognize 七 (seven) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e03"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "七つ",
+          "reading": "",
+          "meaning": "nanatsu — seven items"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/七",
+        "https://en.wiktionary.org/wiki/七",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=七"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_025",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "八",
+      "reading": "はち",
+      "meaning": "eight",
+      "learning_goal": "Recognize 八 (eight) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0516b"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "八つ",
+          "reading": "",
+          "meaning": "yattsu — eight items"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/八",
+        "https://en.wiktionary.org/wiki/八",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=八"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_026",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "九",
+      "reading": "きゅう / く",
+      "meaning": "nine",
+      "learning_goal": "Recognize 九 (nine) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e5d"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "九月",
+          "reading": "",
+          "meaning": "kugatsu — September"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/九",
+        "https://en.wiktionary.org/wiki/九",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=九"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_027",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "十",
+      "reading": "じゅう",
+      "meaning": "ten",
+      "learning_goal": "Recognize 十 (ten) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05341"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "十円",
+          "reading": "",
+          "meaning": "jūen — 10 yen"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/十",
+        "https://en.wiktionary.org/wiki/十",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=十"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_028",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "百",
+      "reading": "ひゃく",
+      "meaning": "hundred",
+      "learning_goal": "Recognize 百 (hundred) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0767e"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "百円",
+          "reading": "",
+          "meaning": "hyakuen — 100 yen"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/百",
+        "https://en.wiktionary.org/wiki/百",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=百"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_029",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "千",
+      "reading": "せん",
+      "meaning": "thousand",
+      "learning_goal": "Recognize 千 (thousand) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05343"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "千円",
+          "reading": "",
+          "meaning": "sen'en — 1,000 yen"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/千",
+        "https://en.wiktionary.org/wiki/千",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=千"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_030",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 1,
+      "japanese_topic": "万",
+      "reading": "まん",
+      "meaning": "ten thousand",
+      "learning_goal": "Recognize 万 (ten thousand) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e07"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "一万円",
+          "reading": "",
+          "meaning": "ichiman'en — 10,000 yen"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/万",
+        "https://en.wiktionary.org/wiki/万",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=万"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_031",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "円",
+      "reading": "えん",
+      "meaning": "yen, circle",
+      "learning_goal": "Recognize 円 (yen, circle) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05186"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "百円",
+          "reading": "",
+          "meaning": "hyakuen — 100 yen"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/円",
+        "https://en.wiktionary.org/wiki/円",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=円"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_032",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "上",
+      "reading": "うえ",
+      "meaning": "up, above",
+      "learning_goal": "Recognize 上 (up, above) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e0a"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "上手",
+          "reading": "",
+          "meaning": "jōzu — skillful"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/上",
+        "https://en.wiktionary.org/wiki/上",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=上"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_033",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "下",
+      "reading": "した",
+      "meaning": "down, below",
+      "learning_goal": "Recognize 下 (down, below) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e0b"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "下手",
+          "reading": "",
+          "meaning": "heta — unskilled"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/下",
+        "https://en.wiktionary.org/wiki/下",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=下"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_034",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "左",
+      "reading": "ひだり",
+      "meaning": "left",
+      "learning_goal": "Recognize 左 (left) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05de6"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "左手",
+          "reading": "",
+          "meaning": "hidarite — left hand"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/左",
+        "https://en.wiktionary.org/wiki/左",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=左"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_035",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "右",
+      "reading": "みぎ",
+      "meaning": "right",
+      "learning_goal": "Recognize 右 (right) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_053f3"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "右手",
+          "reading": "",
+          "meaning": "migite — right hand"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/右",
+        "https://en.wiktionary.org/wiki/右",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=右"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_036",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "中",
+      "reading": "なか",
+      "meaning": "middle, inside",
+      "learning_goal": "Recognize 中 (middle, inside) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04e2d"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "一日中",
+          "reading": "",
+          "meaning": "ichinichijū — all day"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/中",
+        "https://en.wiktionary.org/wiki/中",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=中"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_037",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "大",
+      "reading": "おおきい",
+      "meaning": "big, large",
+      "learning_goal": "Recognize 大 (big, large) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05927"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "大学",
+          "reading": "",
+          "meaning": "daigaku — university"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/大",
+        "https://en.wiktionary.org/wiki/大",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=大"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_038",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "小",
+      "reading": "ちいさい",
+      "meaning": "small, little",
+      "learning_goal": "Recognize 小 (small, little) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05c0f"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "小学校",
+          "reading": "",
+          "meaning": "shōgakkō — elementary school"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/小",
+        "https://en.wiktionary.org/wiki/小",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=小"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_039",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "本",
+      "reading": "ほん",
+      "meaning": "book, origin",
+      "learning_goal": "Recognize 本 (book, origin) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0672c"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "日本",
+          "reading": "",
+          "meaning": "Nihon — Japan"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/本",
+        "https://en.wiktionary.org/wiki/本",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=本"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_040",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "林",
+      "reading": "はやし",
+      "meaning": "woods, grove",
+      "learning_goal": "Recognize 林 (woods, grove) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_06797"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "林道",
+          "reading": "",
+          "meaning": "rindō — forest path"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/林",
+        "https://en.wiktionary.org/wiki/林",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=林"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP001"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [
+        "EP001"
+      ],
+      "first_taught_date": "2026-12-21",
+      "last_revision_date": null,
+      "coverage_status": "published_taught"
+    },
+    {
+      "objective_id": "KNJ_041",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "森",
+      "reading": "もり",
+      "meaning": "forest",
+      "learning_goal": "Recognize 森 (forest) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_068ee"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "森林",
+          "reading": "",
+          "meaning": "shinrin — forest"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/森",
+        "https://en.wiktionary.org/wiki/森",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=森"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP001"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [
+        "EP001"
+      ],
+      "first_taught_date": "2026-12-21",
+      "last_revision_date": null,
+      "coverage_status": "published_taught"
+    },
+    {
+      "objective_id": "KNJ_042",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "休",
+      "reading": "やすむ",
+      "meaning": "rest, break",
+      "learning_goal": "Recognize 休 (rest, break) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04f11"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "休み",
+          "reading": "",
+          "meaning": "yasumi — holiday/break"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/休",
+        "https://en.wiktionary.org/wiki/休",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=休"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP002"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [
+        "EP002"
+      ],
+      "first_taught_date": "2026-12-21",
+      "last_revision_date": null,
+      "coverage_status": "published_taught"
+    },
+    {
+      "objective_id": "KNJ_043",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "明",
+      "reading": "あかるい",
+      "meaning": "bright",
+      "learning_goal": "Recognize 明 (bright) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0660e"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "明日",
+          "reading": "",
+          "meaning": "ashita — tomorrow"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/明",
+        "https://en.wiktionary.org/wiki/明",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=明"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP004"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "generated_pending"
+    },
+    {
+      "objective_id": "KNJ_044",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "男",
+      "reading": "おとこ",
+      "meaning": "man, male",
+      "learning_goal": "Recognize 男 (man, male) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_07537"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "男性",
+          "reading": "",
+          "meaning": "dansei — male"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/男",
+        "https://en.wiktionary.org/wiki/男",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=男"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_045",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "女",
+      "reading": "おんな",
+      "meaning": "woman, female",
+      "learning_goal": "Recognize 女 (woman, female) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05973"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "女性",
+          "reading": "",
+          "meaning": "josei — female"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/女",
+        "https://en.wiktionary.org/wiki/女",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=女"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_046",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "子",
+      "reading": "こ",
+      "meaning": "child",
+      "learning_goal": "Recognize 子 (child) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05b50"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "子ども",
+          "reading": "",
+          "meaning": "kodomo — child"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/子",
+        "https://en.wiktionary.org/wiki/子",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=子"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_047",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "父",
+      "reading": "ちち",
+      "meaning": "father",
+      "learning_goal": "Recognize 父 (father) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_07236"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "お父さん",
+          "reading": "",
+          "meaning": "otōsan — dad"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/父",
+        "https://en.wiktionary.org/wiki/父",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=父"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_048",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "母",
+      "reading": "はは",
+      "meaning": "mother",
+      "learning_goal": "Recognize 母 (mother) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_06bcd"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "お母さん",
+          "reading": "",
+          "meaning": "okāsan — mom"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/母",
+        "https://en.wiktionary.org/wiki/母",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=母"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_049",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "友",
+      "reading": "とも",
+      "meaning": "friend",
+      "learning_goal": "Recognize 友 (friend) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_053cb"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "友達",
+          "reading": "",
+          "meaning": "tomodachi — friend"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/友",
+        "https://en.wiktionary.org/wiki/友",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=友"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_050",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "先",
+      "reading": "さき",
+      "meaning": "ahead, previous",
+      "learning_goal": "Recognize 先 (ahead, previous) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05148"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "先生",
+          "reading": "",
+          "meaning": "sensei — teacher"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/先",
+        "https://en.wiktionary.org/wiki/先",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=先"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_051",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "生",
+      "reading": "いきる / なま",
+      "meaning": "life, raw, birth",
+      "learning_goal": "Recognize 生 (life, raw, birth) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0751f"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "学生",
+          "reading": "",
+          "meaning": "gakusei — student"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/生",
+        "https://en.wiktionary.org/wiki/生",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=生"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_052",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "学",
+      "reading": "まなぶ",
+      "meaning": "study, learn",
+      "learning_goal": "Recognize 学 (study, learn) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05b66"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "学校",
+          "reading": "",
+          "meaning": "gakkō — school"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/学",
+        "https://en.wiktionary.org/wiki/学",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=学"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_053",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "校",
+      "reading": "こう",
+      "meaning": "school",
+      "learning_goal": "Recognize 校 (school) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_06821"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "高校",
+          "reading": "",
+          "meaning": "kōkō — high school"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/校",
+        "https://en.wiktionary.org/wiki/校",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=校"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_054",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "名",
+      "reading": "なまえ",
+      "meaning": "name",
+      "learning_goal": "Recognize 名 (name) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0540d"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "名前",
+          "reading": "",
+          "meaning": "namae — name"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/名",
+        "https://en.wiktionary.org/wiki/名",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=名"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_055",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "年",
+      "reading": "とし",
+      "meaning": "year",
+      "learning_goal": "Recognize 年 (year) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05e74"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "今年",
+          "reading": "",
+          "meaning": "kotoshi — this year"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/年",
+        "https://en.wiktionary.org/wiki/年",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=年"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_056",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "今",
+      "reading": "いま",
+      "meaning": "now",
+      "learning_goal": "Recognize 今 (now) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04eca"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "今日",
+          "reading": "",
+          "meaning": "kyō — today"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/今",
+        "https://en.wiktionary.org/wiki/今",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=今"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_057",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "時",
+      "reading": "とき / じ",
+      "meaning": "time, hour",
+      "learning_goal": "Recognize 時 (time, hour) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_06642"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "時間",
+          "reading": "",
+          "meaning": "jikan — time"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/時",
+        "https://en.wiktionary.org/wiki/時",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=時"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_058",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "分",
+      "reading": "ふん / わかる",
+      "meaning": "minute, divide, understand",
+      "learning_goal": "Recognize 分 (minute, divide, understand) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05206"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "五分",
+          "reading": "",
+          "meaning": "gofun — five minutes"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/分",
+        "https://en.wiktionary.org/wiki/分",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=分"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_059",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "半",
+      "reading": "はん",
+      "meaning": "half",
+      "learning_goal": "Recognize 半 (half) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0534a"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "半分",
+          "reading": "",
+          "meaning": "hanbun — half"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/半",
+        "https://en.wiktionary.org/wiki/半",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=半"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_060",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "何",
+      "reading": "なに / なん",
+      "meaning": "what",
+      "learning_goal": "Recognize 何 (what) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_04f55"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "何時",
+          "reading": "",
+          "meaning": "nanji — what time"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/何",
+        "https://en.wiktionary.org/wiki/何",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=何"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_061",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "天",
+      "reading": "てん",
+      "meaning": "sky, heaven",
+      "learning_goal": "Recognize 天 (sky, heaven) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05929"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "天気",
+          "reading": "",
+          "meaning": "tenki — weather"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/天",
+        "https://en.wiktionary.org/wiki/天",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=天"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_062",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "気",
+      "reading": "き",
+      "meaning": "spirit, energy, air",
+      "learning_goal": "Recognize 気 (spirit, energy, air) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_06c17"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "元気",
+          "reading": "",
+          "meaning": "genki — well/energetic"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/気",
+        "https://en.wiktionary.org/wiki/気",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=気"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_063",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "雨",
+      "reading": "あめ",
+      "meaning": "rain",
+      "learning_goal": "Recognize 雨 (rain) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_096e8"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "雨傘",
+          "reading": "",
+          "meaning": "amagasa — umbrella"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/雨",
+        "https://en.wiktionary.org/wiki/雨",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=雨"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_064",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "空",
+      "reading": "そら",
+      "meaning": "sky, empty",
+      "learning_goal": "Recognize 空 (sky, empty) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_07a7a"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "空港",
+          "reading": "",
+          "meaning": "kūkō — airport"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/空",
+        "https://en.wiktionary.org/wiki/空",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=空"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_065",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "花",
+      "reading": "はな",
+      "meaning": "flower",
+      "learning_goal": "Recognize 花 (flower) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_082b1"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "花火",
+          "reading": "",
+          "meaning": "hanabi — fireworks"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/花",
+        "https://en.wiktionary.org/wiki/花",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=花"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_066",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "草",
+      "reading": "くさ",
+      "meaning": "grass",
+      "learning_goal": "Recognize 草 (grass) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08349"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "草原",
+          "reading": "",
+          "meaning": "sōgen — meadow"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/草",
+        "https://en.wiktionary.org/wiki/草",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=草"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_067",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "石",
+      "reading": "いし",
+      "meaning": "stone, rock",
+      "learning_goal": "Recognize 石 (stone, rock) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_077f3"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "石橋",
+          "reading": "",
+          "meaning": "ishibashi — stone bridge"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/石",
+        "https://en.wiktionary.org/wiki/石",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=石"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_068",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "夕",
+      "reading": "ゆう",
+      "meaning": "evening",
+      "learning_goal": "Recognize 夕 (evening) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05915"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "夕方",
+          "reading": "",
+          "meaning": "yūgata — early evening"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/夕",
+        "https://en.wiktionary.org/wiki/夕",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=夕"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_069",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "白",
+      "reading": "しろ",
+      "meaning": "white",
+      "learning_goal": "Recognize 白 (white) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0767d"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "面白い",
+          "reading": "",
+          "meaning": "omoshiroi — interesting"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/白",
+        "https://en.wiktionary.org/wiki/白",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=白"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_070",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "赤",
+      "reading": "あか",
+      "meaning": "red",
+      "learning_goal": "Recognize 赤 (red) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08d64"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "赤ちゃん",
+          "reading": "",
+          "meaning": "akachan — baby"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/赤",
+        "https://en.wiktionary.org/wiki/赤",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=赤"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_071",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "青",
+      "reading": "あお",
+      "meaning": "blue, green (trad.)",
+      "learning_goal": "Recognize 青 (blue, green (trad.)) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_09752"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "青空",
+          "reading": "",
+          "meaning": "aozora — blue sky"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/青",
+        "https://en.wiktionary.org/wiki/青",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=青"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_072",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "車",
+      "reading": "くるま",
+      "meaning": "car, wheel",
+      "learning_goal": "Recognize 車 (car, wheel) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08eca"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "電車",
+          "reading": "",
+          "meaning": "densha — train"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/車",
+        "https://en.wiktionary.org/wiki/車",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=車"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_073",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "電",
+      "reading": "でん",
+      "meaning": "electricity",
+      "learning_goal": "Recognize 電 (electricity) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_096fb"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "電話",
+          "reading": "",
+          "meaning": "denwa — telephone"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/電",
+        "https://en.wiktionary.org/wiki/電",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=電"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_074",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "門",
+      "reading": "もん",
+      "meaning": "gate",
+      "learning_goal": "Recognize 門 (gate) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_09580"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "専門",
+          "reading": "",
+          "meaning": "senmon — specialty"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/門",
+        "https://en.wiktionary.org/wiki/門",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=門"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_075",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "間",
+      "reading": "あいだ / ま",
+      "meaning": "between, space, interval",
+      "learning_goal": "Recognize 間 (between, space, interval) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_09593"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "時間",
+          "reading": "",
+          "meaning": "jikan — time"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/間",
+        "https://en.wiktionary.org/wiki/間",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=間"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_076",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "駅",
+      "reading": "えき",
+      "meaning": "train station",
+      "learning_goal": "Recognize 駅 (train station) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_099c5"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "東京駅",
+          "reading": "",
+          "meaning": "Tōkyō-eki — Tokyo Station"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/駅",
+        "https://en.wiktionary.org/wiki/駅",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=駅"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_077",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "出",
+      "reading": "でる",
+      "meaning": "exit, go out",
+      "learning_goal": "Recognize 出 (exit, go out) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_051fa"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "出口",
+          "reading": "",
+          "meaning": "deguchi — exit"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/出",
+        "https://en.wiktionary.org/wiki/出",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=出"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_078",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "入",
+      "reading": "はいる",
+      "meaning": "enter, go in",
+      "learning_goal": "Recognize 入 (enter, go in) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05165"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "入口",
+          "reading": "",
+          "meaning": "iriguchi — entrance"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/入",
+        "https://en.wiktionary.org/wiki/入",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=入"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_079",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "見",
+      "reading": "みる",
+      "meaning": "see, look",
+      "learning_goal": "Recognize 見 (see, look) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0898b"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "意見",
+          "reading": "",
+          "meaning": "iken — opinion"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/見",
+        "https://en.wiktionary.org/wiki/見",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=見"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_080",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "行",
+      "reading": "いく",
+      "meaning": "go",
+      "learning_goal": "Recognize 行 (go) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0884c"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "旅行",
+          "reading": "",
+          "meaning": "ryokō — travel"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/行",
+        "https://en.wiktionary.org/wiki/行",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=行"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_081",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "来",
+      "reading": "くる",
+      "meaning": "come",
+      "learning_goal": "Recognize 来 (come) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_06765"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "来年",
+          "reading": "",
+          "meaning": "rainen — next year"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/来",
+        "https://en.wiktionary.org/wiki/来",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=来"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_082",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "食",
+      "reading": "たべる",
+      "meaning": "eat, food",
+      "learning_goal": "Recognize 食 (eat, food) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_098df"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "食べ物",
+          "reading": "",
+          "meaning": "tabemono — food"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/食",
+        "https://en.wiktionary.org/wiki/食",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=食"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_083",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "飲",
+      "reading": "のむ",
+      "meaning": "drink",
+      "learning_goal": "Recognize 飲 (drink) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_098f2"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "飲み物",
+          "reading": "",
+          "meaning": "nomimono — drink"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/飲",
+        "https://en.wiktionary.org/wiki/飲",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=飲"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_084",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "買",
+      "reading": "かう",
+      "meaning": "buy",
+      "learning_goal": "Recognize 買 (buy) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08cb7"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "買い物",
+          "reading": "",
+          "meaning": "kaimono — shopping"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/買",
+        "https://en.wiktionary.org/wiki/買",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=買"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_085",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "読",
+      "reading": "よむ",
+      "meaning": "read",
+      "learning_goal": "Recognize 読 (read) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08aad"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "読書",
+          "reading": "",
+          "meaning": "dokusho — reading"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/読",
+        "https://en.wiktionary.org/wiki/読",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=読"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_086",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "書",
+      "reading": "かく",
+      "meaning": "write",
+      "learning_goal": "Recognize 書 (write) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_066f8"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "辞書",
+          "reading": "",
+          "meaning": "jisho — dictionary"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/書",
+        "https://en.wiktionary.org/wiki/書",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=書"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_087",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "聞",
+      "reading": "きく",
+      "meaning": "hear, ask",
+      "learning_goal": "Recognize 聞 (hear, ask) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0805e"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "新聞",
+          "reading": "",
+          "meaning": "shinbun — newspaper"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/聞",
+        "https://en.wiktionary.org/wiki/聞",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=聞"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_088",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "話",
+      "reading": "はなす",
+      "meaning": "speak, story",
+      "learning_goal": "Recognize 話 (speak, story) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08a71"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "会話",
+          "reading": "",
+          "meaning": "kaiwa — conversation"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/話",
+        "https://en.wiktionary.org/wiki/話",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=話"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_089",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "語",
+      "reading": "ご",
+      "meaning": "language, word",
+      "learning_goal": "Recognize 語 (language, word) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08a9e"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "日本語",
+          "reading": "",
+          "meaning": "Nihongo — Japanese"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/語",
+        "https://en.wiktionary.org/wiki/語",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=語"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_090",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "言",
+      "reading": "いう",
+      "meaning": "say, word",
+      "learning_goal": "Recognize 言 (say, word) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_08a00"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "言葉",
+          "reading": "",
+          "meaning": "kotoba — word/language"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/言",
+        "https://en.wiktionary.org/wiki/言",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=言"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_091",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "高",
+      "reading": "たかい",
+      "meaning": "tall, expensive",
+      "learning_goal": "Recognize 高 (tall, expensive) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_09ad8"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "高校",
+          "reading": "",
+          "meaning": "kōkō — high school"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/高",
+        "https://en.wiktionary.org/wiki/高",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=高"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_092",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "安",
+      "reading": "やすい",
+      "meaning": "cheap, peaceful",
+      "learning_goal": "Recognize 安 (cheap, peaceful) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05b89"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "安心",
+          "reading": "",
+          "meaning": "anshin — relief"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/安",
+        "https://en.wiktionary.org/wiki/安",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=安"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_093",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "新",
+      "reading": "あたらしい",
+      "meaning": "new",
+      "learning_goal": "Recognize 新 (new) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_065b0"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "新聞",
+          "reading": "",
+          "meaning": "shinbun — newspaper"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/新",
+        "https://en.wiktionary.org/wiki/新",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=新"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_094",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "古",
+      "reading": "ふるい",
+      "meaning": "old",
+      "learning_goal": "Recognize 古 (old) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_053e4"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "中古",
+          "reading": "",
+          "meaning": "chūko — secondhand"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/古",
+        "https://en.wiktionary.org/wiki/古",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=古"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_095",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "長",
+      "reading": "ながい",
+      "meaning": "long, leader",
+      "learning_goal": "Recognize 長 (long, leader) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_09577"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "社長",
+          "reading": "",
+          "meaning": "shachō — company president"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/長",
+        "https://en.wiktionary.org/wiki/長",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=長"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_096",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "多",
+      "reading": "おおい",
+      "meaning": "many, much",
+      "learning_goal": "Recognize 多 (many, much) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0591a"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "多い",
+          "reading": "",
+          "meaning": "ōi — many"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/多",
+        "https://en.wiktionary.org/wiki/多",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=多"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_097",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "少",
+      "reading": "すくない",
+      "meaning": "few, little",
+      "learning_goal": "Recognize 少 (few, little) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05c11"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "少し",
+          "reading": "",
+          "meaning": "sukoshi — a little"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/少",
+        "https://en.wiktionary.org/wiki/少",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=少"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_098",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "前",
+      "reading": "まえ",
+      "meaning": "before, front",
+      "learning_goal": "Recognize 前 (before, front) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0524d"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "午前",
+          "reading": "",
+          "meaning": "gozen — AM"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/前",
+        "https://en.wiktionary.org/wiki/前",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=前"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_099",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "後",
+      "reading": "うしろ / あと",
+      "meaning": "after, behind",
+      "learning_goal": "Recognize 後 (after, behind) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_05f8c"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "午後",
+          "reading": "",
+          "meaning": "gogo — PM"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/後",
+        "https://en.wiktionary.org/wiki/後",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=後"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "KNJ_100",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "kanji",
+      "subcategory": "JLPT N5 / Grade 1",
+      "difficulty": 2,
+      "japanese_topic": "好",
+      "reading": "すき",
+      "meaning": "like, fond of",
+      "learning_goal": "Recognize 好 (like, fond of) and read common beginner words.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [
+        "char_kanji_0597d"
+      ],
+      "vocabulary_examples": [
+        {
+          "jp": "好き",
+          "reading": "",
+          "meaning": "suki — like"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/好",
+        "https://en.wiktionary.org/wiki/好",
+        "https://kanjivg.tagaini.net/viewer.html?kanji=好"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP012"
+      ],
+      "scheduled_episode_references": [
+        "EP012"
+      ],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "scheduled_reserved"
+    }
+  ]
+}

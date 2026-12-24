@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "curriculum_name": "MochiTeaches Long-Term Japanese Curriculum",
+  "active_levels": [
+    "foundation",
+    "n5"
+  ],
+  "locked_future_levels": [
+    "n4",
+    "n3",
+    "n2",
+    "n1"
+  ],
+  "n4_activation_phrase": "ACTIVATE N4 CURRICULUM",
+  "disclaimer": "Planning target ranges (e.g., ~100–120 Kanji, ~700–900 vocabulary, ~80–120 grammar patterns) are internal MochiTeaches targets — NOT an official JLPT syllabus. Watching videos alone does not guarantee passing JLPT N5.",
+  "character_curriculum_ref": "mochi_studio_v2/config/character_curriculum.json",
+  "category_balance_targets_pct": {
+    "expressions_facts_culture": 30,
+    "vocabulary_conversations": 25,
+    "grammar_storytelling": 20,
+    "kanji_stories": 15,
+    "anime_quizzes_mistakes": 10
+  },
+  "planning_targets": {
+    "hiragana_basic": 46,
+    "katakana_basic": 46,
+    "kanji_objectives_range": "100-120",
+    "vocabulary_objectives_range": "700-900 words (44 thematic clusters)",
+    "grammar_objectives_range": "80-120 patterns (90 seeded/verified)"
+  },
+  "summary_counts": {
+    "total_objectives": 282,
+    "verified_objectives": 95,
+    "seeded_objectives": 187
+  },
+  "files": [
+    "foundation.json",
+    "n5_vocabulary.json",
+    "n5_grammar.json",
+    "n5_kanji.json",
+    "n5_conversation.json",
+    "n5_reading.json",
+    "n5_listening.json",
+    "n5_enrichment.json",
+    "n5_revision.json"
+  ],
+  "first_30_day_roadmap": [
+    "Days 1–7 (Dec 25–31): Kana foundation (あ–お, ア–イ) + existing EP008–EP012 + core greetings & particles (は, が, を, です, か)",
+    "Days 8–14 (Jan 1–7): Katakana ウ–オ + Hiragana か–け + polite verbs (ます/ません) + ordering/café expressions + Weekend Quizzes",
+    "Days 15–21 (Jan 8–14): Hiragana こ + さ–そ + demonstratives (これ/それ/あれ) + numbers/time + restaurant & shopping conversations",
+    "Days 22–30 (Jan 15–23): Katakana カ–コ + い/な-adjectives + requests (てください/をください) + anime vs polite + 30-day N5 checkpoint"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "english": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "secondary_voice": "af_bella",
+    "alternative_male_engine": "edge",
+    "alternative_male_voice": "en-US-BrianNeural",
+    "lang": "en-us",
+    "default_speed": 1.0,
+    "speed_range": [0.95, 1.08]
+  },
+  "japanese": {
+    "engine": "edge",
+    "voice": "ja-JP-NanamiNeural",
+    "alternative_voice": "ja-JP-KeitaNeural",
+    "kokoro_fallback": "jf_alpha",
+    "rate": "-8%",
+    "pitch": "+0Hz"
+  },
+  "mastering": {
+    "target_lufs": -15.0,
+    "true_peak_db": -1.0,
+    "lra": 11.0,
+    "sample_rate": 48000,
+    "bgm_duck_db": -21.0,
+    "sfx_gain_db": -12.0,
+    "ambience_gain_db": -26.0
+  }
+}

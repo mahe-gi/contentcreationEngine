@@ -1,0 +1,1899 @@
+{
+  "level": "n5",
+  "stage": "C",
+  "note": "44 thematic clusters representing ~700-900 internal N5 planning target words (NOT an official JLPT syllabus).",
+  "objectives": [
+    {
+      "objective_id": "VOC_001",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "time",
+      "difficulty": 1,
+      "japanese_topic": "時間",
+      "reading": "じかん",
+      "meaning": "Clock time (時・分・半)",
+      "learning_goal": "Use core time vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_002",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "days_week",
+      "difficulty": 1,
+      "japanese_topic": "曜日",
+      "reading": "ようび",
+      "meaning": "Days of the week (月〜日)",
+      "learning_goal": "Use core days week vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_003",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "dates",
+      "difficulty": 2,
+      "japanese_topic": "日付",
+      "reading": "ひづけ",
+      "meaning": "Months & calendar dates",
+      "learning_goal": "Use core dates vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_004",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "family_own",
+      "difficulty": 1,
+      "japanese_topic": "家族",
+      "reading": "かぞく",
+      "meaning": "Own family terms (母・父・兄・姉)",
+      "learning_goal": "Use core family own vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_005",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "family_other",
+      "difficulty": 2,
+      "japanese_topic": "ご家族",
+      "reading": "ごかぞく",
+      "meaning": "Polite other-family terms",
+      "learning_goal": "Use core family other vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_006",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "food_core",
+      "difficulty": 1,
+      "japanese_topic": "食べ物",
+      "reading": "たべもの",
+      "meaning": "Everyday foods (ごはん・パン・肉・魚)",
+      "learning_goal": "Use core food core vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_007",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "drinks",
+      "difficulty": 1,
+      "japanese_topic": "飲み物",
+      "reading": "のみもの",
+      "meaning": "Drinks (水・お茶・コーヒー・牛乳)",
+      "learning_goal": "Use core drinks vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_008",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "colors",
+      "difficulty": 1,
+      "japanese_topic": "色",
+      "reading": "いろ",
+      "meaning": "Basic colors (赤・青・白・黒・緑)",
+      "learning_goal": "Use core colors vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_009",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "places",
+      "difficulty": 1,
+      "japanese_topic": "場所",
+      "reading": "ばしょ",
+      "meaning": "Everyday places (駅・学校・店・病院)",
+      "learning_goal": "Use core places vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_010",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "transport",
+      "difficulty": 1,
+      "japanese_topic": "乗り物",
+      "reading": "のりもの",
+      "meaning": "Transport (電車・バス・自転車・駅)",
+      "learning_goal": "Use core transport vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_011",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "school",
+      "difficulty": 1,
+      "japanese_topic": "学校",
+      "reading": "がっこう",
+      "meaning": "School & study words",
+      "learning_goal": "Use core school vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_012",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "work",
+      "difficulty": 2,
+      "japanese_topic": "仕事",
+      "reading": "しごと",
+      "meaning": "Basic work & office words",
+      "learning_goal": "Use core work vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_013",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "daily_routine",
+      "difficulty": 1,
+      "japanese_topic": "毎日",
+      "reading": "まいにち",
+      "meaning": "Morning-to-night routine verbs",
+      "learning_goal": "Use core daily routine vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_014",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "weather",
+      "difficulty": 1,
+      "japanese_topic": "天気",
+      "reading": "てんき",
+      "meaning": "Weather words (晴れ・雨・雪・暑い)",
+      "learning_goal": "Use core weather vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_015",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "body",
+      "difficulty": 1,
+      "japanese_topic": "体",
+      "reading": "からだ",
+      "meaning": "Body parts (頭・目・耳・口・手・足)",
+      "learning_goal": "Use core body vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_016",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "clothes",
+      "difficulty": 2,
+      "japanese_topic": "服",
+      "reading": "ふく",
+      "meaning": "Clothing items",
+      "learning_goal": "Use core clothes vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_017",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "home",
+      "difficulty": 2,
+      "japanese_topic": "家",
+      "reading": "いえ",
+      "meaning": "Rooms & furniture",
+      "learning_goal": "Use core home vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_018",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "adjectives_feelings",
+      "difficulty": 2,
+      "japanese_topic": "気持ち",
+      "reading": "きもち",
+      "meaning": "Feelings & emotions",
+      "learning_goal": "Use core adjectives feelings vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_019",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "adjectives_size",
+      "difficulty": 1,
+      "japanese_topic": "大きさ",
+      "reading": "おおきさ",
+      "meaning": "Size, speed & quality",
+      "learning_goal": "Use core adjectives size vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_020",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "counters_basic",
+      "difficulty": 2,
+      "japanese_topic": "助数詞",
+      "reading": "じょすうし",
+      "meaning": "Essential counters (〜つ・〜人・〜本・〜枚)",
+      "learning_goal": "Use core counters basic vocabulary naturally in short Japanese sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_021",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "animals",
+      "difficulty": 2,
+      "japanese_topic": "動物",
+      "reading": "どうぶつ",
+      "meaning": "Common animals (犬・猫・鳥・魚・ウサギ)",
+      "learning_goal": "Recognize and use common animals (犬・猫・鳥・魚・ウサギ) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_022",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "nature",
+      "difficulty": 2,
+      "japanese_topic": "自然",
+      "reading": "しぜん",
+      "meaning": "Nature words (山・川・海・木・花・空)",
+      "learning_goal": "Recognize and use nature words (山・川・海・木・花・空) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_023",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "fruit",
+      "difficulty": 2,
+      "japanese_topic": "果物",
+      "reading": "くだもの",
+      "meaning": "Fruits (りんご・みかん・バナナ)",
+      "learning_goal": "Recognize and use fruits (りんご・みかん・バナナ) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_024",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "vegetables",
+      "difficulty": 2,
+      "japanese_topic": "野菜",
+      "reading": "やさい",
+      "meaning": "Vegetables",
+      "learning_goal": "Recognize and use vegetables in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_025",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "restaurant_menu",
+      "difficulty": 2,
+      "japanese_topic": "メニュー",
+      "reading": "めにゅー",
+      "meaning": "Menu & ordering vocabulary",
+      "learning_goal": "Recognize and use menu & ordering vocabulary in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_026",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "konbini",
+      "difficulty": 2,
+      "japanese_topic": "コンビニ",
+      "reading": "こんびに",
+      "meaning": "Convenience store essentials",
+      "learning_goal": "Recognize and use convenience store essentials in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_027",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "shopping_money",
+      "difficulty": 2,
+      "japanese_topic": "買い物",
+      "reading": "かいもの",
+      "meaning": "Prices, yen & payment words",
+      "learning_goal": "Recognize and use prices, yen & payment words in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_028",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "directions_pos",
+      "difficulty": 2,
+      "japanese_topic": "位置",
+      "reading": "いち",
+      "meaning": "Positions (上・下・前・後ろ・右・左)",
+      "learning_goal": "Recognize and use positions (上・下・前・後ろ・右・左) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_029",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "hobbies",
+      "difficulty": 2,
+      "japanese_topic": "趣味",
+      "reading": "しゅみ",
+      "meaning": "Hobbies & free time",
+      "learning_goal": "Recognize and use hobbies & free time in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_030",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "sports",
+      "difficulty": 2,
+      "japanese_topic": "スポーツ",
+      "reading": "すぽーつ",
+      "meaning": "Sports & exercise",
+      "learning_goal": "Recognize and use sports & exercise in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_031",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "music_media",
+      "difficulty": 2,
+      "japanese_topic": "音楽",
+      "reading": "おんがく",
+      "meaning": "Music, movies & books",
+      "learning_goal": "Recognize and use music, movies & books in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_032",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "seasons",
+      "difficulty": 2,
+      "japanese_topic": "季節",
+      "reading": "きせつ",
+      "meaning": "Four seasons in Japan",
+      "learning_goal": "Recognize and use four seasons in japan in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_033",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "travel_hotel",
+      "difficulty": 2,
+      "japanese_topic": "旅行",
+      "reading": "りょこう",
+      "meaning": "Travel & hotel words",
+      "learning_goal": "Recognize and use travel & hotel words in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_034",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "health_clinic",
+      "difficulty": 2,
+      "japanese_topic": "病気",
+      "reading": "びょうき",
+      "meaning": "Feeling sick & pharmacy basics",
+      "learning_goal": "Recognize and use feeling sick & pharmacy basics in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_035",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "verbs_move",
+      "difficulty": 2,
+      "japanese_topic": "移動動詞",
+      "reading": "いどうどうし",
+      "meaning": "Movement verbs (行く・来る・帰る・歩く)",
+      "learning_goal": "Recognize and use movement verbs (行く・来る・帰る・歩く) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_036",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "verbs_daily",
+      "difficulty": 2,
+      "japanese_topic": "生活動詞",
+      "reading": "せいかつどうし",
+      "meaning": "Daily verbs (起きる・寝る・食べる・飲む)",
+      "learning_goal": "Recognize and use daily verbs (起きる・寝る・食べる・飲む) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_037",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "verbs_comm",
+      "difficulty": 2,
+      "japanese_topic": "会話動詞",
+      "reading": "かいわどうし",
+      "meaning": "Communication verbs (話す・聞く・読む・書く)",
+      "learning_goal": "Recognize and use communication verbs (話す・聞く・読む・書く) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_038",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "verbs_action",
+      "difficulty": 2,
+      "japanese_topic": "行動動詞",
+      "reading": "こうどうどうし",
+      "meaning": "Action verbs (買う・売る・使う・作る)",
+      "learning_goal": "Recognize and use action verbs (買う・売る・使う・作る) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_039",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "adverbs_freq",
+      "difficulty": 2,
+      "japanese_topic": "頻度",
+      "reading": "ひんど",
+      "meaning": "Frequency adverbs (いつも・よく・ときどき)",
+      "learning_goal": "Recognize and use frequency adverbs (いつも・よく・ときどき) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_040",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "adverbs_deg",
+      "difficulty": 2,
+      "japanese_topic": "程度",
+      "reading": "ていど",
+      "meaning": "Degree adverbs (とても・少し・もう・まだ)",
+      "learning_goal": "Recognize and use degree adverbs (とても・少し・もう・まだ) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_041",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "katakana_loan_food",
+      "difficulty": 2,
+      "japanese_topic": "カタカナ食",
+      "reading": "かたかなしょく",
+      "meaning": "Food loanwords (パン・サラダ・アイス)",
+      "learning_goal": "Recognize and use food loanwords (パン・サラダ・アイス) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_042",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "katakana_loan_tech",
+      "difficulty": 2,
+      "japanese_topic": "カタカナ物",
+      "reading": "かたかなもの",
+      "meaning": "Everyday loanwords (スマホ・テレビ・カメラ)",
+      "learning_goal": "Recognize and use everyday loanwords (スマホ・テレビ・カメラ) in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_043",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "time_relative",
+      "difficulty": 2,
+      "japanese_topic": "時表現",
+      "reading": "ときひょうげん",
+      "meaning": "Yesterday/today/tomorrow/week/month",
+      "learning_goal": "Recognize and use yesterday/today/tomorrow/week/month in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "VOC_044",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "vocabulary",
+      "subcategory": "question_words",
+      "difficulty": 2,
+      "japanese_topic": "疑問詞",
+      "reading": "ぎもんし",
+      "meaning": "Who/what/where/when/why/how",
+      "learning_goal": "Recognize and use who/what/where/when/why/how in beginner sentences.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "vocabulary_story",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    }
+  ]
+}

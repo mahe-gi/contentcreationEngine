@@ -1,0 +1,176 @@
+{
+  "level": "n5",
+  "stage": "F",
+  "objectives": [
+    {
+      "objective_id": "RDG_001",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "F",
+      "category": "reading",
+      "subcategory": "short_sentences",
+      "difficulty": 1,
+      "japanese_topic": "短文読解",
+      "reading": "たんぶんどっかい",
+      "meaning": "Reading 1-line beginner sentences",
+      "learning_goal": "Read a simple S-O-V sentence without romaji.",
+      "prerequisite_objective_ids": [
+        "FND_012",
+        "GRM_005"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "RDG_002",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "F",
+      "category": "reading",
+      "subcategory": "signs_menus",
+      "difficulty": 1,
+      "japanese_topic": "表示・メニュー",
+      "reading": "ひょうじ・めにゅー",
+      "meaning": "Signs & ramen menus",
+      "learning_goal": "Spot 入口/出口, 営業中, and basic menu prices.",
+      "prerequisite_objective_ids": [
+        "FND_013"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "culture",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "RDG_003",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "F",
+      "category": "reading",
+      "subcategory": "dialogues",
+      "difficulty": 2,
+      "japanese_topic": "短い会話文",
+      "reading": "みじかいかいわぶん",
+      "meaning": "Mini 2-turn dialogues",
+      "learning_goal": "Comprehend a short text message exchange.",
+      "prerequisite_objective_ids": [
+        "CNV_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "RDG_004",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "F",
+      "category": "reading",
+      "subcategory": "descriptions",
+      "difficulty": 2,
+      "japanese_topic": "紹介文",
+      "reading": "しょうかいぶん",
+      "meaning": "Everyday place/pet descriptions",
+      "learning_goal": "Identify 3 key facts from a short paragraph.",
+      "prerequisite_objective_ids": [
+        "GRM_017"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    }
+  ]
+}

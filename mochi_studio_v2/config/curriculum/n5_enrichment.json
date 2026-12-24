@@ -1,0 +1,433 @@
+{
+  "level": "foundation/n5",
+  "stage": "A/E/F",
+  "objectives": [
+    {
+      "objective_id": "ENR_001",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "enrichment",
+      "subcategory": "kanji_compound",
+      "difficulty": 1,
+      "japanese_topic": "花火",
+      "reading": "はなび",
+      "meaning": "Fireworks ('fire flowers')",
+      "learning_goal": "Remember 花火 as a poetic compound of 花 (flower) + 火 (fire).",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/花火"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "kanji_story",
+        "culture"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP003"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [
+        "EP003"
+      ],
+      "first_taught_date": "2026-12-22",
+      "last_revision_date": null,
+      "coverage_status": "published_taught"
+    },
+    {
+      "objective_id": "ENR_002",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "enrichment",
+      "subcategory": "common_mistakes",
+      "difficulty": 1,
+      "japanese_topic": "大丈夫です",
+      "reading": "だいじょうぶです",
+      "meaning": "It's okay / No thank you (polite decline)",
+      "learning_goal": "Recognize when 大丈夫です politely declines an offer.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/大丈夫"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "surprising_expression",
+        "common_mistakes"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP006"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [
+        "EP006"
+      ],
+      "first_taught_date": "2026-12-23",
+      "last_revision_date": null,
+      "coverage_status": "published_taught"
+    },
+    {
+      "objective_id": "ENR_003",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "enrichment",
+      "subcategory": "culture",
+      "difficulty": 1,
+      "japanese_topic": "いただきます",
+      "reading": "いただきます",
+      "meaning": "Phrase said before eating",
+      "learning_goal": "Understand the gratitude meaning before meals in Japan.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/頂きます"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "culture",
+        "surprising_expression"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP007"
+      ],
+      "scheduled_episode_references": [
+        "EP007"
+      ],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "scheduled_reserved"
+    },
+    {
+      "objective_id": "ENR_004",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "F",
+      "category": "enrichment",
+      "subcategory": "lookalike_kanji",
+      "difficulty": 2,
+      "japanese_topic": "鳥 vs 烏",
+      "reading": "とり vs からす",
+      "meaning": "Bird vs crow (1-stroke difference!)",
+      "learning_goal": "Distinguish 鳥 (bird) from 烏 (crow — dark eye stroke missing!).",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/search/鳥",
+        "https://jisho.org/search/烏"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "interactive_challenge",
+        "kanji_story"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP008"
+      ],
+      "scheduled_episode_references": [
+        "EP008"
+      ],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "scheduled_reserved"
+    },
+    {
+      "objective_id": "ENR_005",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "enrichment",
+      "subcategory": "anime_vs_real",
+      "difficulty": 1,
+      "japanese_topic": "なに / なん",
+      "reading": "なに / なん",
+      "meaning": "What? (anime shout vs polite everyday)",
+      "learning_goal": "Use なに vs なん naturally and politely outside anime.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/何"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "anime_vs_real",
+        "common_mistakes"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP009"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "generated_pending"
+    },
+    {
+      "objective_id": "ENR_006",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "enrichment",
+      "subcategory": "culture",
+      "difficulty": 2,
+      "japanese_topic": "お疲れ様です",
+      "reading": "おつかれさまです",
+      "meaning": "Thank you for your hard work",
+      "learning_goal": "Use Japan's everyday appreciation phrase naturally.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/お疲れ様"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "culture",
+        "surprising_expression"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP010"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "generated_pending"
+    },
+    {
+      "objective_id": "ENR_007",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "C",
+      "category": "enrichment",
+      "subcategory": "interesting_vocabulary",
+      "difficulty": 2,
+      "japanese_topic": "木漏れ日",
+      "reading": "こもれび",
+      "meaning": "Sunlight filtering through leaves",
+      "learning_goal": "Appreciate compound imagery 木 + 漏れ + 日 (enrichment, beyond core N5).",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/木漏れ日"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "interesting_expression",
+        "culture"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP011"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "generated_pending"
+    },
+    {
+      "objective_id": "ENR_008",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "enrichment",
+      "subcategory": "anime_vs_real",
+      "difficulty": 1,
+      "japanese_topic": "俺 vs 僕 vs 私",
+      "reading": "おれ vs ぼく vs わたし",
+      "meaning": "Pronouns in anime vs polite life",
+      "learning_goal": "Avoid sounding overly tough/casual with strangers.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "anime_vs_real",
+        "common_mistakes"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "ENR_009",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "enrichment",
+      "subcategory": "culture",
+      "difficulty": 1,
+      "japanese_topic": "ごちそうさまでした",
+      "reading": "ごちそうさまでした",
+      "meaning": "Thank you for the meal (after eating)",
+      "learning_goal": "Pair properly with いただきます after finishing a meal.",
+      "prerequisite_objective_ids": [
+        "ENR_003"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "culture"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "ENR_010",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "E",
+      "category": "enrichment",
+      "subcategory": "culture",
+      "difficulty": 1,
+      "japanese_topic": "いらっしゃいませ",
+      "reading": "いらっしゃいませ",
+      "meaning": "Welcome (to our store)",
+      "learning_goal": "Know why you don't need to repeat it back to clerks!",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "culture",
+        "surprising_expression"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    }
+  ]
+}

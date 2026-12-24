@@ -1,0 +1,3811 @@
+{
+  "level": "n5",
+  "stage": "B/D",
+  "objectives": [
+    {
+      "objective_id": "GRM_001",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "copula",
+      "difficulty": 1,
+      "japanese_topic": "です",
+      "reading": "です",
+      "meaning": "Polite 'is/am/are'",
+      "learning_goal": "Build polite noun sentences (X は Y です).",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "Mochi introduces himself using です!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_002",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "particles",
+      "difficulty": 1,
+      "japanese_topic": "は (topic marker)",
+      "reading": "わ",
+      "meaning": "Topic marker 'as for...'",
+      "learning_goal": "Mark the sentence topic using は (pronounced wa).",
+      "prerequisite_objective_ids": [
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "Why is は written 'ha' yet pronounced 'wa'?",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_003",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "particles",
+      "difficulty": 1,
+      "japanese_topic": "か (question marker)",
+      "reading": "か",
+      "meaning": "Sentence-ending question marker",
+      "learning_goal": "Turn any statement into a polite question with か.",
+      "prerequisite_objective_ids": [
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "Japanese needs NO question mark — just add か!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_004",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "particles",
+      "difficulty": 1,
+      "japanese_topic": "の (possession)",
+      "reading": "の",
+      "meaning": "Possessive / noun connector",
+      "learning_goal": "Link nouns cleanly (Mochiのほん = Mochi's book).",
+      "prerequisite_objective_ids": [
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_005",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "particles",
+      "difficulty": 1,
+      "japanese_topic": "を (object marker)",
+      "reading": "お",
+      "meaning": "Direct object marker",
+      "learning_goal": "Mark what receives an action (ラーメンを食べます).",
+      "prerequisite_objective_ids": [
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "Mochi visits a ramen shop and eats everything with を!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_006",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "particles",
+      "difficulty": 1,
+      "japanese_topic": "に (time / destination)",
+      "reading": "に",
+      "meaning": "Specific time & destination marker",
+      "learning_goal": "Pinpoint time or destination (7時に行きます).",
+      "prerequisite_objective_ids": [
+        "GRM_005"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_007",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "particles",
+      "difficulty": 1,
+      "japanese_topic": "で (location of action / tool)",
+      "reading": "で",
+      "meaning": "Place of action / means / tool",
+      "learning_goal": "Distinguish action location で from existence に.",
+      "prerequisite_objective_ids": [
+        "GRM_006"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "Stop mixing up に and で at cafés!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_008",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "particles",
+      "difficulty": 1,
+      "japanese_topic": "が (subject / emphasis)",
+      "reading": "が",
+      "meaning": "Subject / focus / liking marker",
+      "learning_goal": "Use が for existence, likes, and new information.",
+      "prerequisite_objective_ids": [
+        "GRM_002"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "は vs が explained in 25 seconds with one cat!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_009",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "particles",
+      "difficulty": 1,
+      "japanese_topic": "と (and / with)",
+      "reading": "と",
+      "meaning": "Exhaustive 'and' / 'together with'",
+      "learning_goal": "List complete noun pairs or companions.",
+      "prerequisite_objective_ids": [
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_010",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "B",
+      "category": "grammar",
+      "subcategory": "particles",
+      "difficulty": 1,
+      "japanese_topic": "も (also / too)",
+      "reading": "も",
+      "meaning": "Inclusive 'also / too'",
+      "learning_goal": "Replace は/が/を with も to mean 'also'.",
+      "prerequisite_objective_ids": [
+        "GRM_002"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_011",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "verbs",
+      "difficulty": 1,
+      "japanese_topic": "ます (polite present/future)",
+      "reading": "ます",
+      "meaning": "Polite affirmative verb ending",
+      "learning_goal": "Say everyday polite actions (食べます, 飲みます, 行きます).",
+      "prerequisite_objective_ids": [
+        "GRM_005"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_012",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "verbs",
+      "difficulty": 1,
+      "japanese_topic": "ません (polite negative)",
+      "reading": "ません",
+      "meaning": "Polite negative verb ending",
+      "learning_goal": "Politely decline or state what you don't do.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_013",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "verbs",
+      "difficulty": 2,
+      "japanese_topic": "ました / ませんでした",
+      "reading": "ました / ませんでした",
+      "meaning": "Polite past & past negative",
+      "learning_goal": "Talk about what you did or didn't do yesterday.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_014",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "demonstratives",
+      "difficulty": 1,
+      "japanese_topic": "これ・それ・あれ",
+      "reading": "これ・それ・あれ",
+      "meaning": "This / that / that over there",
+      "learning_goal": "Point to objects based on speaker/listener distance.",
+      "prerequisite_objective_ids": [
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "Order anything in Japan even if you forget its name!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_015",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "demonstratives",
+      "difficulty": 1,
+      "japanese_topic": "この・その・あの + noun",
+      "reading": "この・その・あの",
+      "meaning": "This/that [noun]",
+      "learning_goal": "Modify a noun directly (このラーメン).",
+      "prerequisite_objective_ids": [
+        "GRM_014"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_016",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "existence",
+      "difficulty": 2,
+      "japanese_topic": "あります / います",
+      "reading": "あります / います",
+      "meaning": "There is / have (inanimate vs animate)",
+      "learning_goal": "Never call a person あります!",
+      "prerequisite_objective_ids": [
+        "GRM_008"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "The hilarious beginner mistake: calling your friend an object!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_017",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "adjectives",
+      "difficulty": 2,
+      "japanese_topic": "い-adjectives (present/neg/past)",
+      "reading": "いけいようし",
+      "meaning": "i-adjective conjugation basics",
+      "learning_goal": "Describe food and weather with おいしい / おいしくない / おいしかった.",
+      "prerequisite_objective_ids": [
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_018",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "adjectives",
+      "difficulty": 2,
+      "japanese_topic": "な-adjectives (present/neg/past)",
+      "reading": "なけいようし",
+      "meaning": "na-adjective basics",
+      "learning_goal": "Use 好き, 元気, 静か naturally with な and です.",
+      "prerequisite_objective_ids": [
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_019",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "requests",
+      "difficulty": 2,
+      "japanese_topic": "〜てください",
+      "reading": "〜てください",
+      "meaning": "Polite 'please do...'",
+      "learning_goal": "Make polite everyday requests (見てください).",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_020",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "requests",
+      "difficulty": 2,
+      "japanese_topic": "〜をください",
+      "reading": "〜をください",
+      "meaning": "Please give me [item]",
+      "learning_goal": "Order items smoothly at cafés and shops.",
+      "prerequisite_objective_ids": [
+        "GRM_005"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "One phrase that survives your whole first Tokyo trip!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_021",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "preferences",
+      "difficulty": 2,
+      "japanese_topic": "〜が好きです / 〜が嫌いです",
+      "reading": "〜がすきです / 〜がきらいです",
+      "meaning": "Like / dislike",
+      "learning_goal": "Express likes naturally using が (not を!).",
+      "prerequisite_objective_ids": [
+        "GRM_008",
+        "GRM_018"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_022",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "invitations",
+      "difficulty": 2,
+      "japanese_topic": "〜ませんか / 〜ましょう",
+      "reading": "〜ませんか / 〜ましょう",
+      "meaning": "Won't you...? / Let's...!",
+      "learning_goal": "Invite friends politely and suggest group actions.",
+      "prerequisite_objective_ids": [
+        "GRM_012"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_023",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "desire",
+      "difficulty": 2,
+      "japanese_topic": "〜たいです",
+      "reading": "〜たいです",
+      "meaning": "Want to do [verb]",
+      "learning_goal": "Express your own wishes (食べたいです = I want to eat!).",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_024",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "permission",
+      "difficulty": 2,
+      "japanese_topic": "〜てもいいですか",
+      "reading": "〜てもいいですか",
+      "meaning": "May I...?",
+      "learning_goal": "Ask polite permission in shops, trains, and temples.",
+      "prerequisite_objective_ids": [
+        "GRM_019"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_025",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "prohibition",
+      "difficulty": 2,
+      "japanese_topic": "〜てはいけません",
+      "reading": "〜てはいけません",
+      "meaning": "Must not...",
+      "learning_goal": "Understand polite rules and signs.",
+      "prerequisite_objective_ids": [
+        "GRM_019"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_026",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "reason",
+      "difficulty": 2,
+      "japanese_topic": "〜から (because)",
+      "reading": "〜から",
+      "meaning": "Reason / 'because...'",
+      "learning_goal": "Connect simple reasons smoothly in conversation.",
+      "prerequisite_objective_ids": [
+        "GRM_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_027",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "へ (direction)",
+      "reading": "え",
+      "meaning": "Toward direction",
+      "learning_goal": "Understand and use へ (direction) in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_028",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "から / まで",
+      "reading": "から / まで",
+      "meaning": "From / until",
+      "learning_goal": "Understand and use から / まで in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_029",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "より / ほど",
+      "reading": "より / ほど",
+      "meaning": "Than / as much as",
+      "learning_goal": "Understand and use より / ほど in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_030",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "や (non-exhaustive and)",
+      "reading": "や",
+      "meaning": "And (etc.)",
+      "learning_goal": "Understand and use や (non-exhaustive and) in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_031",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "か (or)",
+      "reading": "か",
+      "meaning": "A or B",
+      "learning_goal": "Understand and use か (or) in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_032",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "ね (confirmation)",
+      "reading": "ね",
+      "meaning": "Right? / isn't it",
+      "learning_goal": "Understand and use ね (confirmation) in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_033",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "よ (emphasis)",
+      "reading": "よ",
+      "meaning": "You know!",
+      "learning_goal": "Understand and use よ (emphasis) in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_034",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "だれ / どなた",
+      "reading": "だれ / どなた",
+      "meaning": "Who (casual/polite)",
+      "learning_goal": "Understand and use だれ / どなた in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_035",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "どこ / どちら",
+      "reading": "どこ / どちら",
+      "meaning": "Where",
+      "learning_goal": "Understand and use どこ / どちら in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_036",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "いつ",
+      "reading": "いつ",
+      "meaning": "When",
+      "learning_goal": "Understand and use いつ in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_037",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "どうして / なぜ",
+      "reading": "どうして / なぜ",
+      "meaning": "Why",
+      "learning_goal": "Understand and use どうして / なぜ in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_038",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "どう / いかが",
+      "reading": "どう / いかが",
+      "meaning": "How",
+      "learning_goal": "Understand and use どう / いかが in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_039",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "どれ / どの",
+      "reading": "どれ / どの",
+      "meaning": "Which",
+      "learning_goal": "Understand and use どれ / どの in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_040",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "いくら",
+      "reading": "いくら",
+      "meaning": "How much (price)",
+      "learning_goal": "Understand and use いくら in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_041",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "いくつ",
+      "reading": "いくつ",
+      "meaning": "How many / how old",
+      "learning_goal": "Understand and use いくつ in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_042",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "どんな",
+      "reading": "どんな",
+      "meaning": "What kind of",
+      "learning_goal": "Understand and use どんな in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_043",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "じゃないです / ではありません",
+      "reading": "じゃないです",
+      "meaning": "Is not (noun/na-adj)",
+      "learning_goal": "Understand and use じゃないです / ではありません in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_044",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "でした / じゃありませんでした",
+      "reading": "でした",
+      "meaning": "Was / was not",
+      "learning_goal": "Understand and use でした / じゃありませんでした in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_045",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ている (ongoing)",
+      "reading": "〜ている",
+      "meaning": "Be doing / state",
+      "learning_goal": "Understand and use 〜ている (ongoing) in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_046",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜てから",
+      "reading": "〜てから",
+      "meaning": "After doing",
+      "learning_goal": "Understand and use 〜てから in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_047",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜まえに",
+      "reading": "〜まえに",
+      "meaning": "Before doing",
+      "learning_goal": "Understand and use 〜まえに in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_048",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜あとで",
+      "reading": "〜あとで",
+      "meaning": "After",
+      "learning_goal": "Understand and use 〜あとで in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_049",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ながら",
+      "reading": "〜ながら",
+      "meaning": "While doing",
+      "learning_goal": "Understand and use 〜ながら in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_050",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜たり〜たりする",
+      "reading": "〜たり〜たりする",
+      "meaning": "Do things like A and B",
+      "learning_goal": "Understand and use 〜たり〜たりする in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_051",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ことができる",
+      "reading": "〜ことができる",
+      "meaning": "Can / be able to",
+      "learning_goal": "Understand and use 〜ことができる in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_052",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜のが好き",
+      "reading": "〜のがすき",
+      "meaning": "Like doing",
+      "learning_goal": "Understand and use 〜のが好き in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_053",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜のが上手 / 下手",
+      "reading": "〜のがじょうず",
+      "meaning": "Good / bad at",
+      "learning_goal": "Understand and use 〜のが上手 / 下手 in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_054",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ほしいです",
+      "reading": "〜ほしいです",
+      "meaning": "Want [noun]",
+      "learning_goal": "Understand and use 〜ほしいです in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_055",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ましょうか",
+      "reading": "〜ましょうか",
+      "meaning": "Shall I...?",
+      "learning_goal": "Understand and use 〜ましょうか in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_056",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜に行きます",
+      "reading": "〜にいきます",
+      "meaning": "Go in order to",
+      "learning_goal": "Understand and use 〜に行きます in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_057",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜たことがある",
+      "reading": "〜たことがある",
+      "meaning": "Have experienced",
+      "learning_goal": "Understand and use 〜たことがある in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_058",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ないほうがいい",
+      "reading": "〜ないほうがいい",
+      "meaning": "Had better not",
+      "learning_goal": "Understand and use 〜ないほうがいい in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_059",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜たほうがいい",
+      "reading": "〜たほうがいい",
+      "meaning": "Had better",
+      "learning_goal": "Understand and use 〜たほうがいい in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_060",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜と思います",
+      "reading": "〜とおもいます",
+      "meaning": "I think that...",
+      "learning_goal": "Understand and use 〜と思います in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_061",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜と言いました",
+      "reading": "〜といいました",
+      "meaning": "Said that...",
+      "learning_goal": "Understand and use 〜と言いました in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_062",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜んです / のです",
+      "reading": "〜んです",
+      "meaning": "Explanatory tone",
+      "learning_goal": "Understand and use 〜んです / のです in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_063",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜すぎる",
+      "reading": "〜すぎる",
+      "meaning": "Too [much]",
+      "learning_goal": "Understand and use 〜すぎる in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_064",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜になる",
+      "reading": "〜になる",
+      "meaning": "Become",
+      "learning_goal": "Understand and use 〜になる in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_065",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜にする",
+      "reading": "〜にする",
+      "meaning": "Decide on / choose",
+      "learning_goal": "Understand and use 〜にする in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_066",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ないでください",
+      "reading": "〜ないでください",
+      "meaning": "Please don't",
+      "learning_goal": "Understand and use 〜ないでください in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_067",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜なくてもいい",
+      "reading": "〜なくてもいい",
+      "meaning": "Don't have to",
+      "learning_goal": "Understand and use 〜なくてもいい in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_068",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜なければなりません",
+      "reading": "〜なければなりません",
+      "meaning": "Must do",
+      "learning_goal": "Understand and use 〜なければなりません in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_069",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "一番〜",
+      "reading": "いちばん〜",
+      "meaning": "The most...",
+      "learning_goal": "Understand and use 一番〜 in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_070",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜と〜とどちらが",
+      "reading": "どちらが",
+      "meaning": "Which is more...",
+      "learning_goal": "Understand and use 〜と〜とどちらが in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_071",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜のほうが",
+      "reading": "〜のほうが",
+      "meaning": "Is more... than",
+      "learning_goal": "Understand and use 〜のほうが in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_072",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "まだ〜ていません",
+      "reading": "まだ〜ていません",
+      "meaning": "Haven't yet",
+      "learning_goal": "Understand and use まだ〜ていません in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_073",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "もう〜ました",
+      "reading": "もう〜ました",
+      "meaning": "Already did",
+      "learning_goal": "Understand and use もう〜ました in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_074",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "たくさん",
+      "reading": "たくさん",
+      "meaning": "Many / a lot",
+      "learning_goal": "Understand and use たくさん in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_075",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "すこし / ちょっと",
+      "reading": "すこし / ちょっと",
+      "meaning": "A little",
+      "learning_goal": "Understand and use すこし / ちょっと in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_076",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "ぜんぜん〜ない",
+      "reading": "ぜんぜん〜ない",
+      "meaning": "Not at all",
+      "learning_goal": "Understand and use ぜんぜん〜ない in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_077",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "あまり〜ない",
+      "reading": "あまり〜ない",
+      "meaning": "Not very",
+      "learning_goal": "Understand and use あまり〜ない in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_078",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "だけ",
+      "reading": "だけ",
+      "meaning": "Only",
+      "learning_goal": "Understand and use だけ in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_079",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "しか〜ない",
+      "reading": "しか〜ない",
+      "meaning": "Nothing but / only",
+      "learning_goal": "Understand and use しか〜ない in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_080",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "でも (however)",
+      "reading": "でも",
+      "meaning": "But / however",
+      "learning_goal": "Understand and use でも (however) in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_081",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "そして",
+      "reading": "そして",
+      "meaning": "And then",
+      "learning_goal": "Understand and use そして in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_082",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "それから",
+      "reading": "それから",
+      "meaning": "After that",
+      "learning_goal": "Understand and use それから in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_083",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "だから",
+      "reading": "だから",
+      "meaning": "Therefore",
+      "learning_goal": "Understand and use だから in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_084",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "それで",
+      "reading": "それで",
+      "meaning": "So",
+      "learning_goal": "Understand and use それで in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_085",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜くらい / ぐらい",
+      "reading": "〜くらい",
+      "meaning": "About / approximately",
+      "learning_goal": "Understand and use 〜くらい / ぐらい in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_086",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ごろ",
+      "reading": "〜ごろ",
+      "meaning": "Around (time)",
+      "learning_goal": "Understand and use 〜ごろ in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_087",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ずつ",
+      "reading": "〜ずつ",
+      "meaning": "Each / at a time",
+      "learning_goal": "Understand and use 〜ずつ in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_088",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜だけじゃなく",
+      "reading": "〜だけじゃなく",
+      "meaning": "Not only",
+      "learning_goal": "Understand and use 〜だけじゃなく in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_089",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ても (even if)",
+      "reading": "〜ても",
+      "meaning": "Even though",
+      "learning_goal": "Understand and use 〜ても (even if) in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "GRM_090",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "D",
+      "category": "grammar",
+      "subcategory": "pattern",
+      "difficulty": 2,
+      "japanese_topic": "〜ときに",
+      "reading": "〜ときに",
+      "meaning": "When (time clause)",
+      "learning_goal": "Understand and use 〜ときに in simple N5 sentences.",
+      "prerequisite_objective_ids": [
+        "GRM_011"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "seeded_needs_verification",
+      "recommended_teaching_formats": [
+        "grammar_storytelling"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    }
+  ]
+}

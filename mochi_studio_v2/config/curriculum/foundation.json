@@ -1,0 +1,700 @@
+{
+  "level": "foundation",
+  "stage": "A",
+  "objectives": [
+    {
+      "objective_id": "FND_001",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "writing_systems",
+      "difficulty": 1,
+      "japanese_topic": "ひらがな・カタカナ・漢字",
+      "reading": "ひらがな・かたかな・かんじ",
+      "meaning": "Three Japanese writing systems",
+      "learning_goal": "Distinguish sound scripts (kana) from meaning scripts (kanji).",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://en.wikipedia.org/wiki/Japanese_writing_system"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "surprising_fact",
+        "visual_story"
+      ],
+      "teaching_angle": "Why Japan uses 3 writing systems on a single ramen menu!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_002",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "pronunciation",
+      "difficulty": 1,
+      "japanese_topic": "あ・い・う・え・お",
+      "reading": "あ・い・う・え・お",
+      "meaning": "Five pure Japanese vowel sounds",
+      "learning_goal": "Pronounce crisp 5-vowel sounds with relaxed jaw.",
+      "prerequisite_objective_ids": [
+        "FND_001"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "beginner_mistake",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "English has 15+ vowels — Japanese only needs 5!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_003",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "greetings",
+      "difficulty": 1,
+      "japanese_topic": "こんにちは",
+      "reading": "こんにちは",
+      "meaning": "Hello (daytime)",
+      "learning_goal": "Greet politely during the day and know the hidden origin (今日は).",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "surprising_expression",
+        "practical_conversation"
+      ],
+      "teaching_angle": "こんにちは is actually an unfinished sentence!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_004",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "greetings",
+      "difficulty": 1,
+      "japanese_topic": "おはよう / おはようございます",
+      "reading": "おはよう / おはようございます",
+      "meaning": "Good morning (casual / polite)",
+      "learning_goal": "Choose casual vs polite morning greeting naturally.",
+      "prerequisite_objective_ids": [
+        "FND_003"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "practical_conversation",
+        "beginner_mistake"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_005",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "greetings",
+      "difficulty": 1,
+      "japanese_topic": "こんばんは",
+      "reading": "こんばんは",
+      "meaning": "Good evening",
+      "learning_goal": "Use evening greeting accurately (written with は read as wa!).",
+      "prerequisite_objective_ids": [
+        "FND_003"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "surprising_expression"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_006",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "polite_expressions",
+      "difficulty": 1,
+      "japanese_topic": "すみません",
+      "reading": "すみません",
+      "meaning": "Excuse me / Sorry / Thank you (polite)",
+      "learning_goal": "Use すみません across three real-life contexts.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [
+        {
+          "jp": "すみません",
+          "reading": "すみません",
+          "meaning": "excuse me / sorry / thanks"
+        }
+      ],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/word/済みません"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "surprising_expression"
+      ],
+      "teaching_angle": "One polite Japanese word that covers sorry, excuse me, and thanks!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "EP005"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [
+        "EP005"
+      ],
+      "first_taught_date": "2026-12-22",
+      "last_revision_date": null,
+      "coverage_status": "published_taught"
+    },
+    {
+      "objective_id": "FND_007",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "polite_expressions",
+      "difficulty": 1,
+      "japanese_topic": "ありがとう / ありがとうございます",
+      "reading": "ありがとう / ありがとうございます",
+      "meaning": "Thank you (casual / polite)",
+      "learning_goal": "Express gratitude politely vs casually.",
+      "prerequisite_objective_ids": [
+        "FND_006"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [
+        {
+          "jp": "ありがとうございます。",
+          "reading": "ありがとうございます。",
+          "meaning": "Thank you very much."
+        }
+      ],
+      "source_references": [
+        "https://jisho.org/word/有り難う"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "surprising_expression",
+        "culture"
+      ],
+      "teaching_angle": "ありがとう literally means 'rare to exist' (有り難い)!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_008",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "polite_expressions",
+      "difficulty": 1,
+      "japanese_topic": "ごめんなさい",
+      "reading": "ごめんなさい",
+      "meaning": "I'm sorry (personal apology)",
+      "learning_goal": "Distinguish warm apology ごめんなさい from polite すみません.",
+      "prerequisite_objective_ids": [
+        "FND_006"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "beginner_mistake",
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_009",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "self_intro",
+      "difficulty": 1,
+      "japanese_topic": "はじめまして / よろしくお願いします",
+      "reading": "はじめまして / よろしくおねがいします",
+      "meaning": "Nice to meet you / Please treat me well",
+      "learning_goal": "Give a natural 2-line first-time self-introduction.",
+      "prerequisite_objective_ids": [
+        "FND_003"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "practical_conversation"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_010",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "numbers",
+      "difficulty": 1,
+      "japanese_topic": "一〜十 (1–10)",
+      "reading": "いち〜じゅう",
+      "meaning": "Numbers 1 to 10",
+      "learning_goal": "Count 1–10 and notice why 4 (し/よん) and 7 (しち/なな) have two readings.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "surprising_fact",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "Why Japanese avoids saying 'shi' for 4 on elevator floors!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_011",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "numbers",
+      "difficulty": 1,
+      "japanese_topic": "十一〜百 (11–100)",
+      "reading": "じゅういち〜ひゃく",
+      "meaning": "Numbers 11 to 100",
+      "learning_goal": "Combine tens and ones cleanly (25 = 二十五).",
+      "prerequisite_objective_ids": [
+        "FND_010"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "grammar_storytelling",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_012",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "kana_bridge",
+      "difficulty": 1,
+      "japanese_topic": "Basic Hiragana (46)",
+      "reading": "ひらがな 46もじ",
+      "meaning": "All 46 basic Hiragana characters",
+      "learning_goal": "Read and write all 46 basic Hiragana via character_daily.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://kanjivg.tagaini.net/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "CH001",
+        "CH002",
+        "CH003",
+        "CH004",
+        "CH005"
+      ],
+      "scheduled_episode_references": [
+        "CH001"
+      ],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "scheduled_reserved"
+    },
+    {
+      "objective_id": "FND_013",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "kana_bridge",
+      "difficulty": 1,
+      "japanese_topic": "Basic Katakana (46)",
+      "reading": "かたかな 46もじ",
+      "meaning": "All 46 basic Katakana characters",
+      "learning_goal": "Read and write all 46 basic Katakana via character_daily.",
+      "prerequisite_objective_ids": [
+        "FND_012"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://kanjivg.tagaini.net/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "character_daily"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [
+        "CH006",
+        "CH007"
+      ],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "generated_pending"
+    },
+    {
+      "objective_id": "FND_014",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "kana_extensions",
+      "difficulty": 2,
+      "japanese_topic": "濁音・半濁音 (゛/゜)",
+      "reading": "だくおん・はんだくおん",
+      "meaning": "Dakuten & Handakuten voiced sounds",
+      "learning_goal": "Recognize how tiny quotes turn か→が and は→ば/ぱ.",
+      "prerequisite_objective_ids": [
+        "FND_012"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "surprising_fact",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_015",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "kana_extensions",
+      "difficulty": 2,
+      "japanese_topic": "拗音 (きゃ・しゅ・ちょ)",
+      "reading": "ようおん",
+      "meaning": "Combined yoon kana sounds",
+      "learning_goal": "Blend consonant-i kana with small ゃ/ゅ/ょ.",
+      "prerequisite_objective_ids": [
+        "FND_012"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "beginner_mistake"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "FND_016",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "A",
+      "category": "foundation",
+      "subcategory": "kana_extensions",
+      "difficulty": 2,
+      "japanese_topic": "促音・長音 (っ / ー)",
+      "reading": "そくおん・ちょうおん",
+      "meaning": "Small っ pause & long vowel patterns",
+      "learning_goal": "Hear timing differences: おばさん (aunt) vs おばあさん (grandmother)!",
+      "prerequisite_objective_ids": [
+        "FND_012"
+      ],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "beginner_mistake",
+        "interactive_challenge"
+      ],
+      "teaching_angle": "One tiny pause or extra vowel turns 'aunt' into 'grandmother'!",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    }
+  ]
+}

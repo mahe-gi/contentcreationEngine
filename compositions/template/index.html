@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --bg: #08090d;
+        --bg-soft: #111521;
+        --ink: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --accent-2: #a855f7;
+        --font-display: "Segoe UI", system-ui, -apple-system, sans-serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font-display);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: radial-gradient(circle at 20% 15%, rgba(56, 189, 248, 0.18), transparent 45%),
+          radial-gradient(circle at 80% 75%, rgba(168, 85, 247, 0.18), transparent 45%),
+          var(--bg);
+      }
+      .grid-bg {
+        position: absolute;
+        inset: 0;
+        background-image: linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+        background-size: 72px 72px;
+      }
+      .orb {
+        position: absolute;
+        width: 560px;
+        height: 560px;
+        border-radius: 50%;
+        filter: blur(90px);
+        opacity: 0.32;
+        pointer-events: none;
+      }
+      .orb-a {
+        top: -120px;
+        left: -140px;
+        background: var(--accent);
+      }
+      .orb-b {
+        bottom: 180px;
+        right: -160px;
+        background: var(--accent-2);
+      }
+      .hero {
+        position: absolute;
+        top: 280px;
+        left: 84px;
+        right: 84px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 28px;
+        border-radius: 999px;
+        border: 1px solid rgba(56, 189, 248, 0.45);
+        background: rgba(15, 23, 42, 0.72);
+        color: var(--accent);
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .badge-dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: var(--accent);
+      }
+      #title {
+        font-size: 96px;
+        line-height: 1.04;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        color: var(--ink);
+      }
+      #subtitle {
+        font-size: 40px;
+        line-height: 1.35;
+        font-weight: 500;
+        color: var(--muted);
+        max-width: 860px;
+      }
+      .captions-stage {
+        position: absolute;
+        left: 72px;
+        right: 72px;
+        bottom: 290px;
+        min-height: 220px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .caption-cue {
+        position: absolute;
+        width: 100%;
+        text-align: center;
+        font-size: 62px;
+        line-height: 1.24;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        text-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+        opacity: 0;
+        transform: translateY(18px) scale(0.96);
+      }
+      .caption-word {
+        display: inline-block;
+        margin: 0 8px;
+        padding: 4px 10px;
+        border-radius: 14px;
+        color: rgba(248, 250, 252, 0.86);
+        background: transparent;
+      }
+      .caption-word.is-active {
+        color: #0b1120;
+        background: var(--accent);
+      }
+      .progress-track {
+        position: absolute;
+        left: 84px;
+        right: 84px;
+        bottom: 120px;
+        height: 10px;
+        border-radius: 999px;
+        background: rgba(148, 163, 184, 0.22);
+        overflow: hidden;
+      }
+      .progress-fill {
+        width: 100%;
+        height: 100%;
+        transform-origin: left center;
+        transform: scaleX(0);
+        background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="6"
+      data-width="1080"
+      data-height="1920"
+      data-composition-variables='[{"id":"badge","type":"string","label":"Badge","default":"VIDEO ENGINE"},{"id":"title","type":"string","label":"Title","default":"Create Videos with Code"},{"id":"subtitle","type":"string","label":"Subtitle","default":"HyperFrames + FFmpeg + Whisper + Edge TTS"},{"id":"accent","type":"color","label":"Accent Color","default":"#38bdf8"},{"id":"duration","type":"number","label":"Duration (s)","default":6},{"id":"cues","type":"string","label":"Caption Cues (JSON)","default":"[]"}]'
+    >
+      <div class="grid-bg"></div>
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+
+      <div class="hero">
+        <div id="badge" class="badge clip" data-start="0" data-duration="6" data-track-index="0">
+          <span class="badge-dot"></span>
+          <span id="badge-text">VIDEO ENGINE</span>
+        </div>
+        <h1 id="title" class="clip" data-start="0" data-duration="6" data-track-index="1">
+          Create Videos with Code
+        </h1>
+        <p id="subtitle" class="clip" data-start="0" data-duration="6" data-track-index="2">
+          HyperFrames + FFmpeg + Whisper + Edge TTS
+        </p>
+      </div>
+
+      <div id="captions-stage" class="captions-stage"></div>
+
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+    </div>
+
+    <script>
+      const vars = (window.__hyperframes && typeof window.__hyperframes.getVariables === "function")
+        ? window.__hyperframes.getVariables()
+        : {};
+
+      const duration = Number(vars.duration || document.getElementById("root").dataset.duration || 6);
+      const badgeText = vars.badge || "VIDEO ENGINE";
+      const titleText = vars.title || "Create Videos with Code";
+      const subtitleText = vars.subtitle || "HyperFrames + FFmpeg + Whisper + Edge TTS";
+      const accent = vars.accent || "#38bdf8";
+      const cues = Array.isArray(vars.cues)
+        ? vars.cues
+        : (() => {
+            try {
+              const parsed = JSON.parse(vars.cues || "[]");
+              return Array.isArray(parsed) ? parsed : [];
+            } catch {
+              return [];
+            }
+          })();
+
+      document.documentElement.style.setProperty("--accent", accent);
+      document.getElementById("badge-text").textContent = badgeText;
+      document.getElementById("title").textContent = titleText;
+      document.getElementById("subtitle").textContent = subtitleText;
+
+      const rootEl = document.getElementById("root");
+      rootEl.setAttribute("data-duration", String(duration));
+      ["badge", "title", "subtitle"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.setAttribute("data-duration", String(duration));
+      });
+
+      const tl = gsap.timeline({ paused: true });
+
+      // Subtle atmospheric drift
+      tl.to(".orb-a", { x: 110, y: 90, duration, ease: "none" }, 0);
+      tl.to(".orb-b", { x: -120, y: -110, duration, ease: "none" }, 0);
+
+      // Hero entrance
+      tl.fromTo(
+        "#badge",
+        { opacity: 0, y: -24 },
+        { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+        0.05
+      );
+      tl.fromTo(
+        "#title",
+        { opacity: 0, y: 42 },
+        { opacity: 1, y: 0, duration: 0.6, ease: "power4.out" },
+        0.15
+      );
+      tl.fromTo(
+        "#subtitle",
+        { opacity: 0, y: 28 },
+        { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" },
+        0.35
+      );
+
+      // Progress bar synced to full video length
+      tl.fromTo(
+        "#progress-fill",
+        { scaleX: 0 },
+        { scaleX: 1, duration, ease: "none" },
+        0
+      );
+
+      // Dynamic Whisper word-synced captions
+      const stage = document.getElementById("captions-stage");
+      cues.forEach((cue, cueIndex) => {
+        const cueStart = Math.max(0, Number(cue.start || 0));
+        const cueEnd = Math.min(duration, Math.max(cueStart + 0.25, Number(cue.end || cueStart + 1)));
+
+        const cueEl = document.createElement("div");
+        cueEl.className = "caption-cue";
+        cueEl.id = `cue-${cueIndex}`;
+
+        const words = Array.isArray(cue.words) && cue.words.length
+          ? cue.words
+          : String(cue.text || "").split(/\s+/).filter(Boolean).map((w) => ({ word: w }));
+
+        words.forEach((wObj, wIndex) => {
+          const span = document.createElement("span");
+          span.className = "caption-word";
+          span.id = `cue-${cueIndex}-w-${wIndex}`;
+          span.textContent = wObj.word || "";
+          cueEl.appendChild(span);
+        });
+
+        stage.appendChild(cueEl);
+
+        tl.fromTo(
+          cueEl,
+          { opacity: 0, y: 22, scale: 0.96 },
+          { opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "power3.out" },
+          cueStart
+        );
+
+        words.forEach((wObj, wIndex) => {
+          const spanEl = document.getElementById(`cue-${cueIndex}-w-${wIndex}`);
+          const wStart = wObj.start !== undefined ? Number(wObj.start) : cueStart;
+          const wEnd = wObj.end !== undefined ? Number(wObj.end) : cueEnd;
+          tl.to(spanEl, { color: "#0b1120", backgroundColor: accent, duration: 0.04 }, wStart);
+          tl.to(spanEl, { color: "rgba(248, 250, 252, 0.88)", backgroundColor: "rgba(0, 0, 0, 0)", duration: 0.06 }, Math.max(wStart + 0.08, wEnd));
+        });
+
+        tl.to(
+          cueEl,
+          { opacity: 0, y: -14, duration: 0.14, ease: "power2.in" },
+          Math.max(cueStart + 0.2, cueEnd - 0.08)
+        );
+        tl.set(cueEl, { opacity: 0, visibility: "hidden" }, cueEnd + 0.06);
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

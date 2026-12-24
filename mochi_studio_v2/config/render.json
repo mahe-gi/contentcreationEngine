@@ -1,0 +1,19 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "fps": 30,
+  "video_codec": "libx264",
+  "video_profile": "high",
+  "pixel_format": "yuv420p",
+  "color_space": "bt709",
+  "crf": 17,
+  "preset": "medium",
+  "audio_codec": "aac",
+  "audio_sample_rate": 48000,
+  "audio_bitrate": "192k",
+  "faststart": true,
+  "hyperframes_quality": "looks",
+  "preview_quality": "draft",
+  "contact_sheet_interval_s": 0.5
+}

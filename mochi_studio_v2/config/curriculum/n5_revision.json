@@ -1,0 +1,166 @@
+{
+  "level": "foundation/n5",
+  "stage": "G",
+  "objectives": [
+    {
+      "objective_id": "REV_001",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "G",
+      "category": "revision",
+      "subcategory": "weekly_character_carousel",
+      "difficulty": 1,
+      "japanese_topic": "週間文字復習",
+      "reading": "しゅうかんもじふくしゅう",
+      "meaning": "Saturday Character Revision Carousel",
+      "learning_goal": "Quiz confirmed published weekly Character lessons.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "weekly_character_carousel"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "REV_002",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "G",
+      "category": "revision",
+      "subcategory": "weekly_n5_carousel",
+      "difficulty": 1,
+      "japanese_topic": "週間N5クイズ",
+      "reading": "しゅうかんえぬごくいず",
+      "meaning": "Sunday Beginner/N5 Quiz Carousel",
+      "learning_goal": "Quiz confirmed published weekly regular lessons.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "weekly_n5_carousel"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "REV_003",
+      "curriculum_version": "1.0",
+      "level": "foundation",
+      "stage": "G",
+      "category": "revision",
+      "subcategory": "day7_reinforcement",
+      "difficulty": 1,
+      "japanese_topic": "7日復習",
+      "reading": "なのかふくしゅう",
+      "meaning": "7-day spaced repetition check",
+      "learning_goal": "Reinforce taught concepts with fresh contexts.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    },
+    {
+      "objective_id": "REV_004",
+      "curriculum_version": "1.0",
+      "level": "n5",
+      "stage": "G",
+      "category": "revision",
+      "subcategory": "day30_checkpoint",
+      "difficulty": 2,
+      "japanese_topic": "30日総復習",
+      "reading": "さんじゅうにちそうふくしゅう",
+      "meaning": "30-day Beginner/N5 checkpoint",
+      "learning_goal": "Audit progress before advancing themes.",
+      "prerequisite_objective_ids": [],
+      "related_objectives": [],
+      "vocabulary_examples": [],
+      "example_sentences": [],
+      "source_references": [
+        "https://jisho.org/",
+        "https://en.wiktionary.org/"
+      ],
+      "verification_status": "verified",
+      "recommended_teaching_formats": [
+        "interactive_challenge"
+      ],
+      "teaching_angle": "",
+      "revision_intervals_days": [
+        3,
+        7,
+        14,
+        30,
+        60,
+        90
+      ],
+      "generated_episode_references": [],
+      "scheduled_episode_references": [],
+      "published_episode_references": [],
+      "first_taught_date": null,
+      "last_revision_date": null,
+      "coverage_status": "not_started"
+    }
+  ]
+}

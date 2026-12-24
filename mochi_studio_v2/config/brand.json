@@ -1,0 +1,48 @@
+{
+  "brand_name": "MochiTeaches",
+  "instagram_handle": "@mochiteaches",
+  "display_name": "Mochi | Learn Japanese",
+  "mascot_name": "Mochi",
+  "mascot_species": "Japanese red fox",
+  "tagline": "Tiny stories. Real Japanese.",
+  "primary_language": "en",
+  "teaching_language": "ja",
+  "palette": {
+    "warm_cream": "#F5EFE0",
+    "paper_white": "#FFF9EF",
+    "charcoal_ink": "#2D2926",
+    "vermilion_red": "#C23B2B",
+    "muted_teal": "#3F6A65",
+    "mochi_orange": "#E98940",
+    "golden_yellow": "#E9B949",
+    "sakura_pink": "#F1B8BF",
+    "deep_navy": "#25374A",
+    "bamboo_green": "#76966A",
+    "forest_green": "#456B50",
+    "soft_sky_blue": "#BFDCE5",
+    "dark_wood": "#694633",
+    "light_wood": "#B7835C"
+  },
+  "typography": {
+    "heading": "Fredoka",
+    "caption": "Nunito",
+    "japanese": "Klee One"
+  },
+  "safe_area": {
+    "width": 1080,
+    "height": 1920,
+    "top": 220,
+    "bottom": 340,
+    "left": 80,
+    "right": 160
+  },
+  "series": [
+    "Magical Kanji",
+    "Hiragana Stories",
+    "Katakana Stories",
+    "Japanese Curiosities",
+    "Everyday Japanese",
+    "Japanese Quizzes",
+    "Mochi's Little Adventures"
+  ]
+}

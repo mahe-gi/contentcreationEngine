@@ -1,0 +1,23 @@
+{
+  "fps": 30,
+  "timing_ms": {
+    "micro_interaction": [100, 250],
+    "object_entrance": [250, 500],
+    "character_reaction": [350, 700],
+    "scene_transition": [300, 700],
+    "major_transformation": [700, 1500],
+    "camera_push": [2000, 4000]
+  },
+  "eases": {
+    "entrance": "power3.out",
+    "exit": "power2.in",
+    "camera": "power2.inOut",
+    "idle": "sine.inOut",
+    "pop": "back.out(1.4)"
+  },
+  "mochi_height_ratio": {
+    "character_scene_min": 0.18,
+    "character_scene_max": 0.30,
+    "closeup_max": 0.45
+  }
+}
