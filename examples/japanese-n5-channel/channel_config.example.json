@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "channel_id": "example_japanese_n5",
+  "channel_name": "Example Japanese Channel",
+  "instagram_handle": "@example_japanese_channel",
+  "expected_instagram_username": "example_japanese_channel",
+  "niche": "japanese_language_beginner_n5",
+  "timezone": "Asia/Kolkata",
+  "note": "Reference policy matching the proven 16-post weekly schedule (2 daily Reels + Sat/Sun weekly revision Carousels; Stories disabled). Replace IDs, handle, bucket, and task prefix before use.",
+  "content_policy": {
+    "character_reels": { "enabled": true, "frequency": "daily", "time_ist": "10:30", "slot_id": "05_Character_Reel_1030" },
+    "regular_reels": { "enabled": true, "frequency": "daily", "time_ist": "19:30", "slot_id": "03_Reel_1930", "style": "educational_entertainment" },
+    "carousels": { "enabled": true, "weekdays": ["Saturday", "Sunday"], "time_ist": "13:00", "slot_id": "02_Carousel_1300", "saturday_type": "character_revision", "sunday_type": "beginner_n5_quiz" },
+    "question_stories": { "enabled": false, "slot_id": "01_Story_0900" },
+    "answer_stories": { "enabled": false, "slot_id": "04_Story_2100" }
+  },
+  "buffer": { "rolling_enabled": true, "target_days": 7, "replenish_threshold": 2, "min_free_disk_gb": 5.0 },
+  "studio": { "host": "127.0.0.1", "port": 4790, "remote_hostname": "" },
+  "media_host": { "provider": "r2", "fallback": "cloudflare", "r2_bucket": "", "r2_staging_prefix": "example-jp-staging/" },
+  "windows_tasks": { "prefix": "ChannelStudio_JP" },
+  "safety": { "auto_publish_enabled": false, "require_human_approval": true }
+}

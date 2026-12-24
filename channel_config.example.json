@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "channel_id": "my_second_channel",
+  "channel_name": "My Educational Channel",
+  "instagram_handle": "@your_channel_handle",
+  "expected_instagram_username": "your_channel_handle",
+  "niche": "replace_with_your_niche",
+  "timezone": "Asia/Kolkata",
+  "languages": {
+    "primary": "en",
+    "teaching": "ja"
+  },
+  "voices": {
+    "primary_engine": "kokoro",
+    "primary_voice": "af_heart",
+    "teaching_engine": "edge",
+    "teaching_voice": "ja-JP-NanamiNeural",
+    "teaching_rate": "-8%"
+  },
+  "branding": {
+    "brand_config": "mochi_studio_v2/config/brand.json",
+    "mascot_rig": "mochi_studio_v2/components/mascot/mochi.js",
+    "mascot_poses_dir": "mochi_studio_v2/assets/characters/mochi/poses",
+    "fonts_dir": "mochi_studio_v2/assets/fonts",
+    "video_template_dir": "compositions/template"
+  },
+  "curriculum": {
+    "active_levels": ["foundation", "n5"],
+    "curriculum_dir": "mochi_studio_v2/config/curriculum",
+    "character_curriculum": "mochi_studio_v2/config/character_curriculum.json",
+    "lesson_bank": "mochi_studio_v2/config/lesson_bank.json"
+  },
+  "research": {
+    "provider": "agy_cli_with_lesson_bank_fallback",
+    "enabled": true
+  },
+  "content_policy": {
+    "character_reels": {
+      "enabled": false,
+      "frequency": "daily",
+      "time_ist": "10:30",
+      "slot_id": "05_Character_Reel_1030"
+    },
+    "regular_reels": {
+      "enabled": true,
+      "frequency": "daily",
+      "time_ist": "19:30",
+      "slot_id": "03_Reel_1930",
+      "style": "educational_entertainment"
+    },
+    "carousels": {
+      "enabled": true,
+      "weekdays": ["Saturday", "Sunday"],
+      "time_ist": "13:00",
+      "slot_id": "02_Carousel_1300",
+      "saturday_type": "character_revision",
+      "sunday_type": "beginner_n5_quiz"
+    },
+    "question_stories": { "enabled": false, "slot_id": "01_Story_0900" },
+    "answer_stories": { "enabled": false, "slot_id": "04_Story_2100" }
+  },
+  "buffer": {
+    "rolling_enabled": true,
+    "target_days": 7,
+    "replenish_threshold": 2,
+    "min_free_disk_gb": 5.0
+  },
+  "studio": {
+    "host": "127.0.0.1",
+    "port": 4790,
+    "remote_hostname": ""
+  },
+  "data_dir": ".",
+  "media_host": {
+    "provider": "r2",
+    "fallback": "cloudflare",
+    "r2_bucket": "",
+    "r2_staging_prefix": "my-second-channel-staging/"
+  },
+  "windows_tasks": {
+    "prefix": "ChannelStudio_Second",
+    "generate_time": "06:00",
+    "notify_time": "08:00",
+    "character_reel_time": "10:30",
+    "carousel_time": "13:00",
+    "reel_time": "19:30",
+    "analytics_time": "22:00",
+    "weekly_report_day": "Sunday",
+    "weekly_report_time": "22:30"
+  },
+  "safety": {
+    "auto_publish_enabled": false,
+    "require_human_approval": true
+  }
+}
