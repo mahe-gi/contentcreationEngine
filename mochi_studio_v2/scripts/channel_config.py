@@ -269,7 +269,7 @@ def init_fresh_channel(
         "carousel_history.json": {"channel_id": safe_id, "handle": handle, "timezone": timezone_name, "carousels": []},
         "story_history.json": {"channel_id": safe_id, "handle": handle, "timezone": timezone_name, "stories": []},
         "analytics_history.json": {"channel_id": safe_id, "brand": channel_name, "handle": handle, "timezone": timezone_name, "minimum_samples_for_trend": 3, "records": [], "snapshots": [], "account_snapshots": [], "media_latest": {}, "insights_permission_granted": False, "missing_permissions": ["instagram_manage_insights"]},
-        "content_calendar.json": {"channel_id": safe_id, "timezone": timezone_name, "daily_packs": {}, "weekly_quizzes": [], "category_targets": {}},
+        "content_calendar.json": {"channel_id": safe_id, "timezone": timezone_name, "daily_packs": [], "weekly_quizzes": [], "category_targets": {}},
         "revision_queue.json": {"channel_id": safe_id, "timezone": timezone_name, "items": []},
         "publishing_log.json": {"channel_id": safe_id, "slots": {}, "records": []},
         "automation_state.json": {
