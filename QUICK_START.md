@@ -17,7 +17,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 .\.venv\Scripts\python.exe mochi_studio_v2\scripts\channel_config.py init `
   --channel-id second_channel `
   --channel-name "Second Channel" `
-  --handle @second_channel `
+  --handle '@second_channel' `
   --expected-username second_channel `
   --niche "your_niche" `
   --port 4790 `

@@ -65,6 +65,6 @@ foreach ($d in @("daily_content","logs","backups","weekly_reports","output","moc
 
 Write-Host "`nSetup complete. Live publishing and scheduled tasks remain DISABLED." -ForegroundColor Green
 Write-Host "Next steps:" -ForegroundColor Cyan
-Write-Host "  1. Initialize a channel: .\.venv\Scripts\python.exe mochi_studio_v2\scripts\channel_config.py init --channel-id my_channel --channel-name 'My Channel' --handle @my_channel --port 4790"
+Write-Host "  1. Initialize a channel: .\.venv\Scripts\python.exe mochi_studio_v2\scripts\channel_config.py init --channel-id my_channel --channel-name 'My Channel' --handle '@my_channel' --port 4790"
 Write-Host "  2. Run diagnostics:      powershell -NoProfile -ExecutionPolicy Bypass -File .\doctor.ps1"
 Write-Host "  3. Start Studio:         powershell -NoProfile -ExecutionPolicy Bypass -File .\start-studio.ps1"

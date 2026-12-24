@@ -1045,7 +1045,7 @@ def main() -> None:
         files = render_carousel(spec, out_dir)
         save_json(out_dir / "weekly_quiz.json", {"mode": spec["mode"], "questions": spec["questions"], "date": parse_date(args.date).isoformat()})
         cal = load_json(_paths(root)["calendar"])
-        cal["weekly_quizzes"].append({"date": parse_date(args.date).isoformat(), "mode": spec["mode"], "out_dir": str(out_dir), "question_count": spec["question_count"]})
+        cal.setdefault("weekly_quizzes", []).append({"date": parse_date(args.date).isoformat(), "mode": spec["mode"], "out_dir": str(out_dir), "question_count": spec["question_count"]})
         save_json(_paths(root)["calendar"], cal)
         out = {"mode": spec["mode"], "question_count": spec["question_count"], "slides": [str(f) for f in files]}
     elif args.cmd == "assemble-daily":

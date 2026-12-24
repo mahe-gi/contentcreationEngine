@@ -73,7 +73,7 @@ Initialize an independent `channel_config.json` and empty history/state files (`
 .\.venv\Scripts\python.exe mochi_studio_v2\scripts\channel_config.py init `
   --channel-id my_second_channel `
   --channel-name "My Second Channel" `
-  --handle @my_second_channel `
+  --handle '@my_second_channel' `
   --expected-username my_second_channel `
   --niche "your_educational_niche" `
   --port 4790 `

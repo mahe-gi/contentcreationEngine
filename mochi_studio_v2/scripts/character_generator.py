@@ -32,7 +32,7 @@ from social_renderer import validate_html_overflow
 
 STUDIO_ROOT = Path(__file__).resolve().parent.parent
 CURRICULUM_PATH = STUDIO_ROOT / "config" / "character_curriculum.json"
-REF_COMPOSITION_DIR = STUDIO_ROOT / "episodes" / "ep005_sumimasen" / "composition"
+REF_COMPOSITION_DIR = STUDIO_ROOT / "templates" / "composition_base"
 CHARACTER_SLOT_ID = "05_Character_Reel_1030"
 CHARACTER_SERIES_ID = "character_daily"
 
@@ -307,10 +307,11 @@ def generate_pilot_episode(spec: dict[str, Any], out_root: Path) -> dict[str, An
     ep_dir = out_root / slug
     comp_dir = ep_dir / "composition"
     comp_dir.mkdir(parents=True, exist_ok=True)
-    for name in ("mochi.js", "gsap.min.js", "hyperframes.json"):
+    shutil.copy2(STUDIO_ROOT / "components" / "mascot" / "mochi.js", comp_dir / "mochi.js")
+    for name in ("gsap.min.js", "hyperframes.json"):
         shutil.copy2(REF_COMPOSITION_DIR / name, comp_dir / name)
     if not (comp_dir / "fonts").exists():
-        shutil.copytree(REF_COMPOSITION_DIR / "fonts", comp_dir / "fonts")
+        shutil.copytree(STUDIO_ROOT / "assets" / "fonts", comp_dir / "fonts")
 
     ep_data = {
         "episode_id": slug,

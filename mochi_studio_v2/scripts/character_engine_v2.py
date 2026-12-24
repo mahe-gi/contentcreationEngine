@@ -35,7 +35,7 @@ from character_renderer_v2 import render_character_composition_v2, render_cover_
 from social_renderer import validate_html_overflow
 
 STUDIO_ROOT = Path(__file__).resolve().parent.parent
-REF_COMPOSITION_DIR = STUDIO_ROOT / "episodes" / "ep005_sumimasen" / "composition"
+REF_COMPOSITION_DIR = STUDIO_ROOT / "templates" / "composition_base"
 BATCH_DIR_DEFAULT = STUDIO_ROOT / "character_series" / "review_batches" / "week_01_v2"
 
 
@@ -564,10 +564,11 @@ def generate_single_v2_reel(spec: dict[str, Any], batch_dir: Path, *, resume: bo
     try:
         comp_dir = ep_dir / "composition"
         comp_dir.mkdir(parents=True, exist_ok=True)
-        for name in ("mochi.js", "gsap.min.js", "hyperframes.json"):
+        shutil.copy2(STUDIO_ROOT / "components" / "mascot" / "mochi.js", comp_dir / "mochi.js")
+        for name in ("gsap.min.js", "hyperframes.json"):
             shutil.copy2(REF_COMPOSITION_DIR / name, comp_dir / name)
         if not (comp_dir / "fonts").exists():
-            shutil.copytree(REF_COMPOSITION_DIR / "fonts", comp_dir / "fonts")
+            shutil.copytree(STUDIO_ROOT / "assets" / "fonts", comp_dir / "fonts")
 
         stroke_data = parse_kanjivg_strokes(spec["kanjivg_code"], allow_fetch=False)
 

@@ -68,7 +68,7 @@ from social_renderer import (
 
 STUDIO_ROOT = Path(__file__).resolve().parent.parent
 LESSON_BANK_PATH = STUDIO_ROOT / "config" / "lesson_bank.json"
-REF_COMPOSITION_DIR = STUDIO_ROOT / "episodes" / "ep005_sumimasen" / "composition"
+REF_COMPOSITION_DIR = STUDIO_ROOT / "templates" / "composition_base"
 
 
 REQUIRED_LESSON_KEYS = {
@@ -748,11 +748,12 @@ def generate_episode_reel(root: Path, lesson_slug: str | None = None, custom_les
         raise FileExistsError(f"Episode directory already has output: {ep_dir}")
     comp_dir = ep_dir / "composition"
     comp_dir.mkdir(parents=True, exist_ok=True)
-    # Copy reusable assets (mochi.js, gsap.min.js, hyperframes.json, fonts/)
-    for name in ("mochi.js", "gsap.min.js", "hyperframes.json"):
+    # Copy reusable assets (mochi.js, gsap.min.js, hyperframes.json, fonts/) from self-contained repo paths
+    shutil.copy2(STUDIO_ROOT / "components" / "mascot" / "mochi.js", comp_dir / "mochi.js")
+    for name in ("gsap.min.js", "hyperframes.json"):
         shutil.copy2(REF_COMPOSITION_DIR / name, comp_dir / name)
     if not (comp_dir / "fonts").exists():
-        shutil.copytree(REF_COMPOSITION_DIR / "fonts", comp_dir / "fonts")
+        shutil.copytree(STUDIO_ROOT / "assets" / "fonts", comp_dir / "fonts")
 
     ep_data = _build_episode_json(ep_num, slug, lesson)
     atomic_write_json(ep_dir / "episode.json", ep_data, stamp_updated=False)
