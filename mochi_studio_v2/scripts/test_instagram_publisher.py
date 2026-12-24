@@ -558,14 +558,15 @@ class TestInstagramPublisher(unittest.TestCase):
         self.assertEqual(ans_unc["status"], "Needs Verification")
 
     def test_tailscale_funnel_guards_teardown_and_provider_fallback(self):
-        from instagram_publisher import _assert_funnel_safety_cfg, tailscale_funnel_media_host
+        from instagram_publisher import FORBIDDEN_DASHBOARD_LOCAL_PORT, _assert_funnel_safety_cfg, tailscale_funnel_media_host
 
-        # Safety guard blocks port 443 and dashboard port 4788
+        # Safety guard blocks port 443 and this channel's configured dashboard port
+        dash_port = FORBIDDEN_DASHBOARD_LOCAL_PORT
         with self.assertRaises(RuntimeError):
             _assert_funnel_safety_cfg({"AllowFunnel": {"h.ts.net:443": True}}, "h.ts.net")
         with self.assertRaises(RuntimeError):
             _assert_funnel_safety_cfg(
-                {"AllowFunnel": {"h.ts.net:8443": True}, "Web": {"h.ts.net:8443": {"Handlers": {"/": {"Proxy": "http://127.0.0.1:4788"}}}}},
+                {"AllowFunnel": {"h.ts.net:8443": True}, "Web": {"h.ts.net:8443": {"Handlers": {"/": {"Proxy": f"http://127.0.0.1:{dash_port}"}}}}},
                 "h.ts.net",
             )
         approved = self.pack / "04_Story_2100" / "02_answer.png"
@@ -574,8 +575,8 @@ class TestInstagramPublisher(unittest.TestCase):
             with tailscale_funnel_media_host([approved], funnel_port=443):
                 self.fail("Must refuse port 443")
         with self.assertRaises(ValueError):
-            with tailscale_funnel_media_host([approved], local_port=4788):
-                self.fail("Must refuse dashboard port 4788")
+            with tailscale_funnel_media_host([approved], local_port=dash_port):
+                self.fail(f"Must refuse dashboard port {dash_port}")
 
         # Mocked happy path verifies single-port off (never reset!) and clean exit
         ts_calls: list[tuple[str, ...]] = []
